@@ -1,6 +1,6 @@
 # 本地来源清单
 
-2026-12-28 06:36:32 扫描。源目录为 `D:\BaiduNetdiskDownload\咕泡第五期-AI大模型零基础到商业实战全栈课`。以下均为相对路径。SHA-256 针对本次读取的 MP4 内容，不能据此判断课程是否录制完整。
+2026-12-28 06:44:28 扫描。源目录为 `D:\BaiduNetdiskDownload\咕泡第五期-AI大模型零基础到商业实战全栈课`。以下均为相对路径。SHA-256 针对本次读取的 MP4 内容，不能据此判断课程是否录制完整。
 
 ## 已读取的 MP4
 
@@ -194,20 +194,240 @@
 | [162](course-videos.md#lesson173) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/162 20250217_使用Pycharm+OpenAI运行第一个大模型案例.mp4.mp4` | 26451497 | `3f4b6670544dfe2ae7adde4b315298684df13917b704de035683e6c98b247407` |
 | [163](course-videos.md#lesson174) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/163 20250218_hanlp本地运行出现的问题及操作步骤分析.mp4.mp4` | 84112815 | `948c471c9c7a53011343668515afe8a15e5ff14ebad7ba232cc07ff894301f13` |
 
+## 本批新增路径
+
+前 187 个文件沿用上批校验值，本次核对路径和大小。新增 204 个路径逐一计算 SHA-256，含 6 个推广短片副本及 10 个产品课副本。
+
+| 课号 | 原始路径 | 字节 | SHA-256 |
+|---|---|---:|---|
+| [164](practice.md#b0) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/164 _ollama+deepseek+anythingllm.mp4.mp4` | 151276380 | `8a955f1bd1505913fb2213d0785a4e0fc5901741fa011d0848a1a6a3ddec0117` |
+| [165](practice.md#b1) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/165 2月21日 Window环境Deepseek+Ollama+Dify搭建个人旅行助手-1.mp4.mp4` | 168919109 | `92010f88867714e9f8d8ce304fa34894fd51c86d6197a43fce0a9f5cf6346ab9` |
+| [166](practice.md#b2) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/166 2月22日Ubuntu+Deepseek-R1+Ollama+Dify实现旅行助手Agent-1.mp4.mp4` | 183153901 | `976b6b1490da51fe4ef2b5aa6106e802e6f6c7a7ff131eecbe4b4e005e420d1e` |
+| [167](practice.md#b3) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/167 【粗剪】DeepSeek-R1+VLLM本地部署保姆级攻略.mp4.mp4` | 299313697 | `0ad317535a1b21304f30ef6f2cfe55a71dbfa7c2ef9be135e6e42c0f481a6e4a` |
+| [168](practice.md#b4) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/168 Ubuntu24环境下部署Video-LLaVA-2视频理解大模型.mp4.mp4` | 182122541 | `7e7fbcdfe46d38a220f2b78edff6b634d60219f8874adada957d957c13f21cff` |
+| [169](practice.md#b5) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/169 2月27日-Window环境下LangChain_ChatChat+Deepseek-R1搭建本地知识库.mp4.mp4` | 258593564 | `9ad7a8ec2be32961f286dbc24244611cfb785555d15cc9758016da03e7884609` |
+| [170](practice.md#b6) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/170 Ubuntu环境下安装LangChain-ChatChat+Deepseek实现本地知识库管理.mp4.mp4` | 215282634 | `80d313488436a9429e75a1469bb3be75832f084578954e94f803ec91739d4edf` |
+| [171](practice.md#b7) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/171 20241225_AnythingLLM+Ollama基于本地私有化大模型搭建RAG知识库.mp4.mp4` | 51155908 | `6ae956c9fc12692d0a6929312c2289ce9563ad53c303fa9cea22f2a9ac8b39bb` |
+| [172](practice.md#b8) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/172 jupyter notebook配置方法-1 .mp4` | 2741573 | `3435cd6566fcff0aadd83706d5488a46f79b56105aaafc03ab7f7d40dc03a009` |
+| [172](practice.md#b9) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/172 jupyter notebook配置方法-1.mp4.mp4` | 188018627 | `69b4eff81c6a03f6cde5dc6893b8465fa5085fc9a895f54917b97ad7fa0949a0` |
+| [173](practice.md#b10) | `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/173 3月21日 Window+Deepseek+RagFlow本地部署教程.mp4.mp4` | 205124302 | `70cf23458537ea6a68e24f11d80b8547eb173c99883550c98d38c1ba3a494c05` |
+| [174](practice.md#b11) | `10 【基础篇】：Python快速入门/174 1-Python环境配置.mp4.mp4` | 33741878 | `32b3ff475c61fcc6bfe29e5f28104e605d0f9aba0d2ef987d3540ce658e8d3f2` |
+| [175](practice.md#b12) | `10 【基础篇】：Python快速入门/175 2-Python库安装工具.mp4.mp4` | 33223267 | `0d0e40a3379cc8d194dfb8a961d5530ca253302b88683b9372b4fb643dde1c57` |
+| [176](practice.md#b13) | `10 【基础篇】：Python快速入门/176 3-Notebook工具使用.mp4.mp4` | 60304444 | `eef76a8805bf270e7e765c96c42b747ae7edcb74d83e50218920e9faeb63e957` |
+| [177](practice.md#b14) | `10 【基础篇】：Python快速入门/177 4-Python简介.mp4.mp4` | 46922456 | `41afd33627601417815fece1d4a0160b6c18f0e725df9c151045e0c5d1956169` |
+| [178](practice.md#b15) | `10 【基础篇】：Python快速入门/178 5-Python数值运算.mp4.mp4` | 30437284 | `02cf75ccdc7607b95c071786c20c2b5413d9b7f87feca54ae51601272fdc8a4f` |
+| [179](practice.md#b16) | `10 【基础篇】：Python快速入门/179 6-Python字符串操作.mp4.mp4` | 28095130 | `c44c72fc279a8a7e3520c1af9f3b54a0d86e384c449a92cb8db78f9573786157` |
+| [180](practice.md#b17) | `10 【基础篇】：Python快速入门/180 7-1-索引结构.mp4.mp4` | 19043570 | `acd730819ba108fbd6e987ecd7fe3c1fe223f3e68f299e845754b39bf6a4db9e` |
+| [181](practice.md#b18) | `10 【基础篇】：Python快速入门/181 7-2-List基础结构.mp4.mp4` | 25853965 | `84834726cd7aab7269084dbf78ce7927b7da1c5ae8fe88bf36888b465bf26338` |
+| [182](practice.md#b19) | `10 【基础篇】：Python快速入门/182 8-List核心操作.mp4.mp4` | 43309705 | `fd8260545ca01310487d8357d2dd404a964f16a930091fbcdcb3c7a66a1609a0` |
+| [183](practice.md#b20) | `10 【基础篇】：Python快速入门/183 9-字典基础定义.mp4.mp4` | 16298073 | `9e24e6853d3fe9941577a2b1db4ef741749e38cf0cabce01914c7d55e7535107` |
+| [184](practice.md#b21) | `10 【基础篇】：Python快速入门/184 10-字典的核心操作.mp4.mp4` | 23857717 | `81809d9618a8ba344bda7e678afc60d83ae2108e08920669f2896fc4337fb88c` |
+| [185](practice.md#b22) | `10 【基础篇】：Python快速入门/185 11-Set结构.mp4.mp4` | 22401662 | `2247c29b7b2c19b938f83c1a9531593f754add44234da78e6cb349df7f72ca87` |
+| [186](practice.md#b23) | `10 【基础篇】：Python快速入门/186 11-赋值机制.mp4.mp4` | 5935328 | `f3d37c47b64f155a79724bb078e00910584009c9f79cdb8e4e2c9d53068c26d7` |
+| [187](practice.md#b24) | `10 【基础篇】：Python快速入门/187 13-判断结构.mp4.mp4` | 13282067 | `ea0024a06bf07bc1fb5dadfe2f6f3607f14ac70b37260f56db833ff210bc0fde` |
+| [188](practice.md#b25) | `10 【基础篇】：Python快速入门/188 14-循环结构.mp4.mp4` | 22712103 | `42b656b0d11ba1e0d53828308005d8726d6d486ca8de051d01eacbc6505f922f` |
+| [189](practice.md#b26) | `10 【基础篇】：Python快速入门/189 15-函数定义.mp4.mp4` | 27273654 | `d1dc5e4b5210acdac4cbfd8e6a559ccf54f421aae9dddf9a9aeb54ca2887b64d` |
+| [190](practice.md#b27) | `10 【基础篇】：Python快速入门/190 16-模块与包.mp4.mp4` | 26941702 | `1997d9423f0543e02db6686b1340f507108018716c1b8a4b014654b6d4f52e9a` |
+| [191](practice.md#b28) | `10 【基础篇】：Python快速入门/191 17-异常处理模块.mp4.mp4` | 41299054 | `888b247698b77fe7d10fec7304ca8060497016f3c5aceb882568c693af447e1d` |
+| [192](practice.md#b29) | `10 【基础篇】：Python快速入门/192 18-文件操作.mp4.mp4` | 40504850 | `39beef2142e078675c7122e12281ffffda546846ad8fe88746d7a174d085241a` |
+| [193](practice.md#b30) | `10 【基础篇】：Python快速入门/193 19-类的基本定义.mp4.mp4` | 26859070 | `e17e76c2b886ec2cf882958baf307fe8039a08ce64d054678a17924765b32101` |
+| [194](practice.md#b31) | `10 【基础篇】：Python快速入门/194 20-类的属性操作.mp4.mp4` | 29496386 | `3b971a56a4a7cddeb805c4192549fb419db003bfc71044127253e374c44d88e4` |
+| [195](practice.md#b32) | `10 【基础篇】：Python快速入门/195 21-时间操作 .mp4` | 2741573 | `3435cd6566fcff0aadd83706d5488a46f79b56105aaafc03ab7f7d40dc03a009` |
+| [195](practice.md#b33) | `10 【基础篇】：Python快速入门/195 21-时间操作.mp4.mp4` | 14621647 | `71b6b98851070a763bfe01055d5144e04ea2ac67962f74690eba46340db73b75` |
+| [196](practice.md#b34) | `10 【基础篇】：Python快速入门/196 22-Python练习题-1.mp4.mp4` | 28136725 | `5620305c26af33a5629e5c00d28c6a46c620730de2632605f0aede0620c4874a` |
+| [197](practice.md#b35) | `10 【基础篇】：Python快速入门/197 23-Python练习题-2.mp4.mp4` | 41142142 | `9a79a55fb54aa6a1f1e470c13d90dc8af57eda4c50e7cc91e0e6ea2522b50211` |
+| [198](practice.md#b36) | `11 【基础篇】：Python数据科学必备工具包实战/198 1-Numpy概述.mp4.mp4` | 26505543 | `364d0f326dfbc67546e40b2d9b132dc348716fcdf4606d3552e778b23ab91185` |
+| [199](practice.md#b37) | `11 【基础篇】：Python数据科学必备工具包实战/199 2-Array数组.mp4.mp4` | 27347512 | `e26207aee1d3ab4b6343f1cb7e3bc3b7e36110d3a65310c86e42ae2422256bef` |
+| [200](practice.md#b38) | `11 【基础篇】：Python数据科学必备工具包实战/200 3-数组结构.mp4.mp4` | 53801111 | `2682d79d38c32c70eaeb3203a99a2cec3b2bb65475e87a91ffc23c4d1c4525ce` |
+| [201](practice.md#b39) | `11 【基础篇】：Python数据科学必备工具包实战/201 4-数组类型.mp4.mp4` | 18688333 | `fedcc23783be66cd0acf7b4356e21eebce8438f514b17c9f3744171e9f1eeea1` |
+| [202](practice.md#b40) | `11 【基础篇】：Python数据科学必备工具包实战/202 5-数值运算.mp4.mp4` | 38803645 | `b15381c4fa78106d4dd29a7fdb38c2306db42badc2319a6f7459717209611c19` |
+| [203](practice.md#b41) | `11 【基础篇】：Python数据科学必备工具包实战/203 6-排序操作.mp4.mp4` | 32845921 | `4f10b8638a10359fcd70fbdeec81f0f6fb1ca26afaaa07c3ac64149d1cdb916a` |
+| [204](practice.md#b42) | `11 【基础篇】：Python数据科学必备工具包实战/204 7-数组形状操作.mp4.mp4` | 48896478 | `304ab426875144106e1a4804016a12282cd4002bb1f5cd009416d005e309ddd7` |
+| [205](practice.md#b43) | `11 【基础篇】：Python数据科学必备工具包实战/205 8-数组生成函数.mp4.mp4` | 39713848 | `a185a2cb3ef05c6c86ce60fe554f9f3db2514d5d7f7bbead49b190ba44b7a156` |
+| [206](practice.md#b44) | `11 【基础篇】：Python数据科学必备工具包实战/206 9-常用生成函数.mp4.mp4` | 23420956 | `40706341fd7fa1f8ff5db5de0ce5db9dea36b514893caf1cc5eddc8606c3ea81` |
+| [207](practice.md#b45) | `11 【基础篇】：Python数据科学必备工具包实战/207 10-四则运算.mp4.mp4` | 25315560 | `39cb7d192034b6b2a903b37e953ad1af2e98f641ef7910bf43f09152d159bae9` |
+| [208](practice.md#b46) | `11 【基础篇】：Python数据科学必备工具包实战/208 11-随机模块.mp4.mp4` | 43664110 | `bf764340c0ee890ff60802642d5154fabf4151b45831902a1ff4d3b9928603b8` |
+| [209](practice.md#b47) | `11 【基础篇】：Python数据科学必备工具包实战/209 12-文件读写.mp4.mp4` | 29922906 | `d512974dbc88d5e2f05a98748856bdd355512dfb79d0a48b1f80eeedcc913924` |
+| [210](practice.md#b48) | `11 【基础篇】：Python数据科学必备工具包实战/210 13-数组保存.mp4.mp4` | 39845424 | `ca4f7a6e6d1f686af4d5a926421d9576c4899004feb9be3e96e829bda9f03d8b` |
+| [211](practice.md#b49) | `11 【基础篇】：Python数据科学必备工具包实战/211 14-练习题-1.mp4.mp4` | 43540403 | `8268814d4b1b2742b08e4f7135bd644edec6606c5afb20a160c809f2ad303497` |
+| [212](practice.md#b50) | `11 【基础篇】：Python数据科学必备工具包实战/212 15-练习题-2.mp4.mp4` | 40809382 | `32376f21a09ee6fd75fb6ab208731b1476ccef92039820c0c25c25cf94e633c0` |
+| [213](practice.md#b51) | `11 【基础篇】：Python数据科学必备工具包实战/213 16-练习题-3.mp4.mp4` | 56184575 | `1fea11b6e43b23cd58defd29ed4447a715a8755d4aefaafadce743368e771b27` |
+| [214](practice.md#b52) | `11 【基础篇】：Python数据科学必备工具包实战/214 1-Pandas概述.mp4.mp4` | 48149320 | `30f493e074b1dd5fd4534eb1021d37b8c2710e2ebffdba395cc3109d5b085cc8` |
+| [215](practice.md#b53) | `11 【基础篇】：Python数据科学必备工具包实战/215 2-Pandas基本操作.mp4.mp4` | 60812033 | `09b4a434c977d147c1c32bc7a8718b50da35ced0927e91b3df717467b0dbfc21` |
+| [216](practice.md#b54) | `11 【基础篇】：Python数据科学必备工具包实战/216 3-Pandas索引.mp4.mp4` | 54805817 | `4797ff67a3a190f487c0a096804552eaf6daa7f7d797be7528287a16293c338d` |
+| [217](practice.md#b55) | `11 【基础篇】：Python数据科学必备工具包实战/217 4-groupby操作.mp4.mp4` | 33472853 | `185364f6d151c6ae1c3381285c92eb1354aae8bab1dbb0881e2f6691304faa55` |
+| [218](practice.md#b56) | `11 【基础篇】：Python数据科学必备工具包实战/218 5-数值运算1.mp4.mp4` | 32259172 | `fe023ea1d6d95f9142f53094f9abce99fd17df1b7f3e3f85dc2c50c2fbb5b668` |
+| [219](practice.md#b57) | `11 【基础篇】：Python数据科学必备工具包实战/219 6-对象操作.mp4.mp4` | 25542393 | `2cb6184e8117b8b35c9e16ad6933035444aebb82b65f4d27f91581c93be014b1` |
+| [220](practice.md#b58) | `11 【基础篇】：Python数据科学必备工具包实战/220 7-对象操作2.mp4.mp4` | 26456909 | `f2d56789c443290641ffa7a5e48bba7f2bf20bb6eaec9dba99f1380b59a3dc77` |
+| [221](practice.md#b59) | `11 【基础篇】：Python数据科学必备工具包实战/221 8-merge操作.mp4.mp4` | 28252939 | `a4c55ceb06c2c26f900f2719cf793920ac21df3c6357823b7e5783f4f19e4731` |
+| [222](practice.md#b60) | `11 【基础篇】：Python数据科学必备工具包实战/222 9-显示设置.mp4.mp4` | 18426965 | `837ad5dbfbd319cf7d9c2a8f1a72323476b67975a664901692faaead9f4a487c` |
+| [223](practice.md#b61) | `11 【基础篇】：Python数据科学必备工具包实战/223 10-数据透视表.mp4.mp4` | 31922487 | `9e6b1fda1f6cd63a3ccc2287ea5f0ba5b652e8fa241cace0543aa611c8b5e466` |
+| [224](practice.md#b62) | `11 【基础篇】：Python数据科学必备工具包实战/224 11-时间操作.mp4.mp4` | 26377569 | `a0b850feaea87d9239d92e8ea0d6ffa4dfe34fbda7c9ce0900ac1a1a8bde75f8` |
+| [225](practice.md#b63) | `11 【基础篇】：Python数据科学必备工具包实战/225 12-时间序列操作.mp4.mp4` | 35810043 | `70b79b0ccc2a8b7d7ab8b91be1f9aece101c39b481002110326c0095ce6685a8` |
+| [226](practice.md#b64) | `11 【基础篇】：Python数据科学必备工具包实战/226 13-Pandas常用操作.mp4.mp4` | 30356362 | `f7f1bd7c980c00141f891a76546aafb56617e05893da463527ab79c31994e1a3` |
+| [227](practice.md#b65) | `11 【基础篇】：Python数据科学必备工具包实战/227 14-Pandas常用操作2.mp4.mp4` | 28277251 | `fd034946035842907d370db8b5ab5e3efca6c35a1a098c246ae0853fe97a937b` |
+| [228](practice.md#b66) | `11 【基础篇】：Python数据科学必备工具包实战/228 15-Groupby操作延伸.mp4.mp4` | 45988974 | `2c77e0d4f417422a1f866f5ce3bdca231bea0a5ec9bf35136470c423ae1192e3` |
+| [229](practice.md#b67) | `11 【基础篇】：Python数据科学必备工具包实战/229 16-字符串操作.mp4.mp4` | 18379447 | `7809b3fe59c77d45bae1344b00b1ec6ed1fbf2b04256066c142d0cb0354ec24c` |
+| [230](practice.md#b68) | `11 【基础篇】：Python数据科学必备工具包实战/230 17-索引进阶.mp4.mp4` | 23098658 | `39689f1c11d72123d3522b972a63a99ae3ddf63988ea7d291d016b71eb78b624` |
+| [231](practice.md#b69) | `11 【基础篇】：Python数据科学必备工具包实战/231 18-Pandas绘图操作.mp4.mp4` | 40126088 | `90496fc6cbf844e976a0c794be10234521aedf81796aa577fddd9a476e8b5215` |
+| [232](practice.md#b70) | `11 【基础篇】：Python数据科学必备工具包实战/232 19-大数据处理技巧.mp4.mp4` | 68707848 | `f3f41a2092460dde58021b76cff77ed1cec6cbc3a0efb924e290218590ce7fa1` |
+| [233](practice.md#b71) | `11 【基础篇】：Python数据科学必备工具包实战/233 1-Matplotlib概述.mp4.mp4` | 27194129 | `d4af0cbba14bc99aec5a2971dc79cf209bfeceae8dc85d9ccc28085bab6940c3` |
+| [234](practice.md#b72) | `11 【基础篇】：Python数据科学必备工具包实战/234 2-子图与标注.mp4.mp4` | 48176647 | `51095244ff5730200da47cddef5220cb66ea4dc4d80ef21cc64ee2a0dcea1c6a` |
+| [235](practice.md#b73) | `11 【基础篇】：Python数据科学必备工具包实战/235 3-风格设置.mp4.mp4` | 12000767 | `b00890eaf96f9bf1740d83d70c976ebfd0a0dbd2ab544c7c3e54df13226958a0` |
+| [236](practice.md#b74) | `11 【基础篇】：Python数据科学必备工具包实战/236 4-条形图.mp4.mp4` | 27977848 | `9daa976cd832552d1bae8dca83d4050f9c74758a5f1fb3972a839daefb280087` |
+| [237](practice.md#b75) | `11 【基础篇】：Python数据科学必备工具包实战/237 5-条形图细节.mp4.mp4` | 28630873 | `d0167e937da939978f5c7a69eac5b800096401f94f23b1a8ec7329c9058e89c4` |
+| [238](practice.md#b76) | `11 【基础篇】：Python数据科学必备工具包实战/238 6-条形图外观.mp4.mp4` | 30112963 | `384198fa0a26bb89c34d19f9809d7a972c28bee067e7b0037705fc15da2e9f80` |
+| [239](practice.md#b77) | `11 【基础篇】：Python数据科学必备工具包实战/239 7-盒图绘制.mp4.mp4` | 19019437 | `6b538ec9327ff1524e7140f576fd2b95fe3255c0e76009879012b498fe2dce59` |
+| [240](practice.md#b78) | `11 【基础篇】：Python数据科学必备工具包实战/240 8-盒图细节.mp4.mp4` | 31584561 | `5c3a2b2894a17c9c6343f3c072c35314621b38344fc3a35e792cb1f26b8e0d24` |
+| [241](practice.md#b79) | `11 【基础篇】：Python数据科学必备工具包实战/241 9-绘图细节设置.mp4.mp4` | 29132067 | `439811f39211f6110f944931ece1045052352f329776ad49f3daf825d197b64f` |
+| [242](practice.md#b80) | `11 【基础篇】：Python数据科学必备工具包实战/242 10-绘图细节设置2.mp4.mp4` | 30471975 | `bc54935a4e5be1d7b128586355c9fd9c79ceb98a69d56b5cc170a4be605090e4` |
+| [243](practice.md#b81) | `11 【基础篇】：Python数据科学必备工具包实战/243 11-直方图与散点图.mp4.mp4` | 36473710 | `d48ff4461735a4cc67215c0764c9fe1ca7074fb869534f2052a95960a4b9d704` |
+| [244](practice.md#b82) | `11 【基础篇】：Python数据科学必备工具包实战/244 12-3D图绘制.mp4.mp4` | 47880858 | `18c111495a046dd00e28b807c77d6c50eea0e70475b8ecd1c27d9395020b6a8f` |
+| [245](practice.md#b83) | `11 【基础篇】：Python数据科学必备工具包实战/245 13-pie图.mp4.mp4` | 31073786 | `0ac65f0ba806317097375eba4aa6562c7edd51aefae7b72a1e26cab35d9cd14c` |
+| [246](practice.md#b84) | `11 【基础篇】：Python数据科学必备工具包实战/246 14-子图布局.mp4.mp4` | 43890880 | `43245cd18c46a563b947e41c40aabc28a6db6ef481bd29928434e709dc2d95d7` |
+| [247](practice.md#b85) | `11 【基础篇】：Python数据科学必备工具包实战/247 15-结合pandas与sklearn.mp4.mp4` | 34837328 | `b06323d02fdd96941e6ecdc33a9d239967c72974ee787c4c868149fb9df1d8f5` |
+| [248](practice.md#b86) | `11 【基础篇】：Python数据科学必备工具包实战/248 0-课程简介1.mp4.mp4` | 5419012 | `b7003c5b7ecbef3d5954c29a09237d36a73e2414b6552504303ca43abac77c25` |
+| [249](practice.md#b87) | `11 【基础篇】：Python数据科学必备工具包实战/249 1整体布局风格设置.mp4.mp4` | 18640835 | `f37d56ea2de708e1676268a83fbd9f0825dfa28e74272cb8076a853fbd1887c9` |
+| [250](practice.md#b88) | `11 【基础篇】：Python数据科学必备工具包实战/250 2风格细节设置.mp4.mp4` | 18274185 | `04fc958cd07aec1df72800ca49765129877b81a1d855567d71fc72a2c9104b02` |
+| [251](practice.md#b89) | `11 【基础篇】：Python数据科学必备工具包实战/251 3调色板.mp4.mp4` | 21353908 | `37978d838fcb1b38217d397d31344669024586db65f3ab29f0ebc05488ac0c33` |
+| [252](practice.md#b90) | `11 【基础篇】：Python数据科学必备工具包实战/252 4调色板颜色设置.mp4.mp4` | 17892840 | `f8beb93cd2d782cf85f4d237a93520b73d3494c5f37492450ab4857bd904b1af` |
+| [253](practice.md#b91) | `11 【基础篇】：Python数据科学必备工具包实战/253 5单变量分析绘图.mp4.mp4` | 22061302 | `39e6890b15259946ba7363d5dbdcdd3487b8f3f40d4d85a9fd2078e4ccf2248f` |
+| [254](practice.md#b92) | `11 【基础篇】：Python数据科学必备工具包实战/254 6回归分析绘图.mp4.mp4` | 21274781 | `56c646296261eb97da650a3a6441778561db600e4c898a58788191b80b2e46a4` |
+| [255](practice.md#b93) | `11 【基础篇】：Python数据科学必备工具包实战/255 7多变量分析绘图.mp4.mp4` | 22152673 | `f4ced65b2d549a8a6d13a56ffee3cead99623f411be4e64277333ddd7a574bfe` |
+| [256](practice.md#b94) | `11 【基础篇】：Python数据科学必备工具包实战/256 8分类属性绘图.mp4.mp4` | 23063069 | `effeedfc48ce13690c944f6852f94688a3b216619d7b1bf2ad516de4c35c3497` |
+| [257](practice.md#b95) | `11 【基础篇】：Python数据科学必备工具包实战/257 9Facetgrid使用方法.mp4.mp4` | 18175089 | `10be79ee92d5428626c5379afbf6d8c0c39c3bfe85f35c626bc51241ab153c75` |
+| [258](practice.md#b96) | `11 【基础篇】：Python数据科学必备工具包实战/258 10Facetgrid绘制多变量 .mp4` | 2741573 | `3435cd6566fcff0aadd83706d5488a46f79b56105aaafc03ab7f7d40dc03a009` |
+| [258](practice.md#b97) | `11 【基础篇】：Python数据科学必备工具包实战/258 10Facetgrid绘制多变量.mp4.mp4` | 22798358 | `00536666543c34ebe4a4b386aaab482a21cf54f921c44a93f9a58e5e6624acea` |
+| [259](practice.md#b98) | `11 【基础篇】：Python数据科学必备工具包实战/259 11热度图绘制.mp4.mp4` | 34538216 | `051b85bd744a2760d5b13a10c6d54af147158ef41a757aa5f4e4b65fea3c4b13` |
+| [260](practice.md#b99) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/260 1-001 Langchain简介.mp4.mp4` | 24599702 | `256ddd0c9c7f6449557270092df1b1322b20741a73a2ddf86cfbb50b862b1eb8` |
+| [261](practice.md#b100) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/261 1-002 api_key设置.mp4.mp4` | 58396299 | `873ad2306ce37d742c47a668ddc19274f073f036558ae84d217deb811951e967` |
+| [262](practice.md#b101) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/262 2-001 Langchain中的基本数据结构.mp4.mp4` | 103679863 | `52b30bbe581efb07b9fbf8f91155e5b3c6225759eb142ff9eee4ac1254ac49ad` |
+| [263](practice.md#b102) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/263 2-002 模型种类.mp4.mp4` | 100895619 | `70f77b486926bb41671129a9a687164aca0374366108e8f590601297d2409101` |
+| [264](practice.md#b103) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/264 3-001 提示.mp4.mp4` | 60703046 | `6aa7165d05eddf202081192157dc5ab8fd2998c0f7056d1353934b18c50def26` |
+| [265](practice.md#b104) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/265 3-002 示例选择器.mp4.mp4` | 74885147 | `46cb70ddd3cc2d52998857b782f5dab4002d816d0433f8032e0c916f9660c854` |
+| [266](practice.md#b105) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/266 3-003 输出解析part1.mp4.mp4` | 94536481 | `6ddb945a63fff480fc4b7cf5282fbc0455097786fc8d7ec6713aa55fdfd846c6` |
+| [267](practice.md#b106) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/267 3-004 输出解析part2.mp4.mp4` | 97142614 | `9a0b1f190cd97f7968da2105e40d8bb0edda64072602a9a92e9a0c43eacf9f8d` |
+| [268](practice.md#b107) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/268 4-001 文档加载器.mp4.mp4` | 62330698 | `2a86b6a0ac017eb5c3543e4ee75b17c3ea03dbf06eb561b724a0bb5e28410ec3` |
+| [269](practice.md#b108) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/269 4-002 文档分割器.mp4.mp4` | 56092890 | `b1f3ad2fceb4608a33ea70ad66fce834aa2a795c51a41f1e12315184eb2253bd` |
+| [270](practice.md#b109) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/270 4-003 文档检索.mp4.mp4` | 65641224 | `49c1a076c04937076485042539ee6c545a66d429dfd1a36439e447f44677b81b` |
+| [271](practice.md#b110) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/271 5-001 记忆.mp4.mp4` | 55229630 | `f0075a7031e2491125078a69236c3202294cbb2333705caf16c2fa91ef8515ed` |
+| [272](practice.md#b111) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/272 5-002 链-简单顺序链.mp4.mp4` | 56333320 | `49772d92bc16d09eca77d7b70ce4b872ec2e4896b003af9d7e90e6575a0409e4` |
+| [273](practice.md#b112) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/273 5-003 链-总结链.mp4.mp4` | 55436983 | `b588416ac063144d56684c4f67591e0399a05b5ad3079db369c4fb2fcc41fcdf` |
+| [274](practice.md#b113) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/274 6-001 Agent智能体简介.mp4.mp4` | 159521448 | `0c193e25b9beed497fd50b72412c9f22ab8859f29dc1c1e701035ff3b63e26b4` |
+| [275](practice.md#b114) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/275 1-总结摘要.mp4.mp4` | 107631777 | `487f22b5eec5b65fc46e4ed339266ce89edb3a62e84766b2a9dbd23371291896` |
+| [276](practice.md#b115) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/276 2-上下文问答.mp4.mp4` | 72904837 | `ec8ae28c3d9e893cdac76fdb421f8a1c0c6c3466c37a64913773fb4b132b91d7` |
+| [277](practice.md#b116) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/277 3- 结构化提取 .mp4` | 2741573 | `3435cd6566fcff0aadd83706d5488a46f79b56105aaafc03ab7f7d40dc03a009` |
+| [277](practice.md#b117) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/277 3- 结构化提取.mp4.mp4` | 116044262 | `6702d9c1ee5f1a5385b7db4d1137371d0d493446145efe6b8e2238abf531ab6f` |
+| [278](practice.md#b118) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/278 4-评估.mp4.mp4` | 146577835 | `3b2b4f7cf596890ebc82f2b175c4b641b2423e8ad0f3733f3c898426b71c6b31` |
+| [279](practice.md#b119) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/279 5- SQL 查询.mp4.mp4` | 97578173 | `825e76cd39b0c980f7a1e0f267aa17b0042920a5795d8e1e7671173c64aad3f6` |
+| [280](practice.md#b120) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/280 6- 代码理解.mp4.mp4` | 66820072 | `078cfab36be3cf622b72da637c3d67ea70a798e9f9d26b9c07f968df71241fbe` |
+| [281](practice.md#b121) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/281 7- api交互.mp4.mp4` | 98916258 | `aa33727539488230033769ec9bfc9106dcd5d538da7cb04ceba561bcd9ac8179` |
+| [282](practice.md#b122) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/282 8 - 聊天机器人.mp4.mp4` | 68140685 | `483c9630e89d293b49f152e743bbb6268358f6690c1ce2eb902d07ee2b0c74a7` |
+| [283](practice.md#b123) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/283 9 - Agent.mp4.mp4` | 133172021 | `50d6e8ffc8aba7bdf93b6bdfcd9ceba63e36af968f1dc95e207518d9b3ab72c7` |
+| [284](practice.md#b124) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/284 1-Agent简介.mp4.mp4` | 18525076 | `184e3a8449c37af673084c37a2ef154a22b038a18a5415adced865a3b961d32f` |
+| [285](practice.md#b125) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/285 2- LangGraph和Agent.mp4.mp4` | 26536994 | `89c2f1457a384cee4b99dc6f58540969968c282847c82f53a873ea74db7ec63a` |
+| [286](practice.md#b126) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/286 3-基础介绍_demo.mp4.mp4` | 128054406 | `39f78645b18061bfeb68e820311b423b8da4030b9d3392ac40db879b6a4b3cd9` |
+| [287](practice.md#b127) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/287 1-简单的图.mp4.mp4` | 105655541 | `5812831ccf32e66e8e6a895ae8844f97296e70944ed514fe1722eaa5c5c1e81a` |
+| [288](practice.md#b128) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/288 2-langraph中的链.mp4.mp4` | 153637818 | `bedf43c89beca984388781feede419e29bbe4128f7c702ae06390cd835a50297` |
+| [289](practice.md#b129) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/289 3-路由.mp4.mp4` | 52583916 | `4db749122e944c07f5aa3c13b74ae467d9c195072fabb940fbf6ec26a09175aa` |
+| [290](practice.md#b130) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/290 4- react agent.mp4.mp4` | 124012727 | `6ae916dfb0c33f0e312c293e9c6e2ffede7df068d0c4f99b897b7caa7d06732f` |
+| [291](practice.md#b131) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/291 5- agent和记忆.mp4.mp4` | 115655633 | `774649e3b40b2efdaa7b22ed67bb7cd5d0c0ddca7fbde5372bea231aa6b984fd` |
+| [292](practice.md#b132) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/292 1-图状态一览.mp4.mp4` | 76590981 | `798e02505ba9f1aa078bf5b7d58176f030b9f3cf83a448dfce56e9c3772881b9` |
+| [293](practice.md#b133) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/293 2-图状态更新.mp4.mp4` | 88312287 | `46eee66a8d14a23d7040b0ea0824e3d54af743bb4831fca816085ce973dcad78` |
+| [294](practice.md#b134) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/294 3-多重状态.mp4.mp4` | 64457517 | `2f8e7387662c12da639ab42ae04f032d68a7453c1ed2c36b8969c789d3569aa4` |
+| [295](practice.md#b135) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/295 4-修剪过滤消息.mp4.mp4` | 74602738 | `6d2aeafb9de0d4686d60db1959555acffbb095ef3db9cad455b5c15547a04544` |
+| [296](practice.md#b136) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/296 1-流式输出.mp4.mp4` | 109401739 | `1c9b7a5d06e977304e1f12f0129c267b3d57c3cba6c82a342b798b3ed2e4b6f9` |
+| [297](practice.md#b137) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/297 2-断点.mp4.mp4` | 61279711 | `efbdcc3a4e87d1182312bb1f1b8c28aa8cde77a7d0c42261595488e0c48fbf61` |
+| [298](practice.md#b138) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/298 3-外部控制修改图状态.mp4.mp4` | 83241580 | `9c2ee7a135c2304c2fb562548790acd7a079382272af3ef062aba4a36817811e` |
+| [299](practice.md#b139) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/299 4 - 动态断点.mp4.mp4` | 33832478 | `0b9f0f2c6c511c957271b15e0db054bd1341a93194711bc8de57368e7c19d4a9` |
+| [300](practice.md#b140) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/300 1-并行运行.mp4.mp4` | 80292496 | `731f0db582c715abfb4a9029f4d304c25065cd3c5a47359cc1d514431151041f` |
+| [301](practice.md#b141) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/301 2 - 子图.mp4.mp4` | 97164456 | `1ef0ca11b8c0283c49f8edd0a502c363d461e70838524c47ce034d14ad93bb51` |
+| [302](practice.md#b142) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/302 3-Map reduce控制流.mp4.mp4` | 94349012 | `4f157e14ee0469347ac5794a729bf20b8c8aef31238d650a755ff0a8c6410178` |
+| [303](practice.md#b143) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/303 1-介绍.mp4.mp4` | 22580671 | `04ed67291fe07affd76bd0fd948e6fe783ecfb5ef874ef0e2f1dbdae004e3c24` |
+| [304](practice.md#b144) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/304 2- 索引part1.mp4.mp4` | 38685363 | `df3c4917a5964579d401a6191ed3278535920960ca139aa5e2b75f3441cdd28d` |
+| [305](practice.md#b145) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/305 3-索引part2.mp4.mp4` | 46142839 | `84a6fd43f24829ea2d7fda26a9a617d53ca6371d36e95f3ffe1dc06a83462565` |
+| [306](practice.md#b146) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/306 4- 索引part3_词嵌入demo.mp4.mp4` | 64552842 | `aa597c509b52da8707243ec259f7d7c57c8eeedf35ddac80dd5da00891bf9068` |
+| [307](practice.md#b147) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/307 5-索引part4_总结.mp4.mp4` | 17640113 | `813d224cd1d2884c602878f0e3ce6c28981cf84d1753c6df03c54aad34e130c2` |
+| [308](practice.md#b148) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/308 6-索引全流程demo.mp4.mp4` | 37002386 | `ff1b9028ae84cad189c56bc286726e9b74c512f9bda8db5185ad104f66060cd8` |
+| [309](practice.md#b149) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/309 7-检索.mp4.mp4` | 15727805 | `8afb847e2f9b6e25c4d351e63065ad260b72e0e663335b6f5c5b02cb5a403058` |
+| [310](practice.md#b150) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/310 8-检索.mp4.mp4` | 28447302 | `eb4d3f56478d8be509f325f1b62dd384bfa07c44770742157c00a6e6c57d6330` |
+| [311](practice.md#b151) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/311 9-生成.mp4.mp4` | 5862858 | `b7ffca05cadd0c6dd84324025f49352860d9583a323cf07699c08173996d645b` |
+| [312](practice.md#b152) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/312 10-生成_demo.mp4.mp4` | 42561209 | `92da663003b64b74402c5ff0e9a25c72953cce83613c5099aa2eff9267e4edeb` |
+| [313](practice.md#b153) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/313 11-问题改写.mp4.mp4` | 14527409 | `6bd3bc790800d2402d77051862a99227204c03a316e835bf9cd6cd8b15555649` |
+| [314](practice.md#b154) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/314 12-问题改写_demo.mp4.mp4` | 118832345 | `a7a28a476ec42c246a1afc5997a01a756aea61b7212299321cf7d901bd6df361` |
+| [315](practice.md#b155) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/315 13-问题改写_rerank_demo.mp4.mp4` | 35778623 | `6083d07833ef333e00590a2425f47accb1da358c52b368c80c3529f452d6056e` |
+| [316](practice.md#b156) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/316 14-问题分解.mp4.mp4` | 15066303 | `9ed782d99b544341296a19aa64b8294c484a115ee0c73bc2d49ab8277fb793dc` |
+| [317](practice.md#b157) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/317 15-问题分解_demo.mp4.mp4` | 101504477 | `4077c3143e17fafb00aa39da0ce1300d6d16d4a3b022087a0947f98d2ab27cda` |
+| [318](practice.md#b158) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/318 16-问题回退.mp4.mp4` | 12473485 | `ad8eece16c60a43d15f74d414d1799bb5e4012f9c2a3a9a02fc035393e9f69bd` |
+| [319](practice.md#b159) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/319 17-问题回退demo.mp4.mp4` | 61635550 | `15aa21219a0d5489d07ff4a0df4b4dd34f82dbf1e20813568be12f21ee960b3e` |
+| [320](practice.md#b160) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/320 18-虚拟文档.mp4.mp4` | 7013122 | `e2b4e8c47b5dd4d8da1173625833eceb92a9e07e6f31b8c21289edd4ebf6047b` |
+| [321](practice.md#b161) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/321 19-虚拟文档demo.mp4.mp4` | 45303339 | `37a4a11c51407bcffee62c2b965b326a8a8a4bb87ce013bd402cd2944f769b28` |
+| [322](practice.md#b162) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/322 20-路由.mp4.mp4` | 14159558 | `66b6a5bf274c504a1b8c6897e107420cece2d4a02d2f1adc9152d59153552e01` |
+| [323](practice.md#b163) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/323 21-路由demo.mp4.mp4` | 72044098 | `a851127c92053d34ab729fdc78bf118d913aa3a4acef889d26635271f22c315c` |
+| [324](practice.md#b164) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/324 22-结构化搜索.mp4.mp4` | 9388244 | `e686d92ae26ea4ff1fb1d0b428bafb069fbdf412377659689f143ca4171fc133` |
+| [325](practice.md#b165) | `12 【实战篇】：LangChain 零基础入门到企业级应用实战/325 23-结构化搜索demo.mp4.mp4` | 89126198 | `d10d0c8e3b9579553d8cdfbe318740216a342ccd29dddb7f7e5b15d2144fce9d` |
+| [351](practice.md#b166) | `13 RAG 入门核心原理到企业级智能交互应用实战/351 2-RAG的概念和LLM的局限性.mp4.mp4` | 15780197 | `67511d2dbd87a5cfff483f25bca26f44e68a95462371a4332c97d61f0b00b0ec` |
+| [352](practice.md#b167) | `13 RAG 入门核心原理到企业级智能交互应用实战/352 3-RAG流程.mp4.mp4` | 35337037 | `a0359a85a5e535ff6afe60d4b5d93bb8cb0553701e7c862647b004737a56f7d8` |
+| [353](practice.md#b168) | `13 RAG 入门核心原理到企业级智能交互应用实战/353 4-PDF文档解析工具.mp4.mp4` | 30929364 | `d281d9860a0fcf30f0012647722d5afc7751529246f35c2bf09d948394dc4e5b` |
+| [354](practice.md#b169) | `13 RAG 入门核心原理到企业级智能交互应用实战/354 5-文本的切割.mp4.mp4` | 37092970 | `8cf56f998ad79294fa5face56b52fa2763c757f33cea9224a0e42a4ae4e1288b` |
+| [355](practice.md#b170) | `13 RAG 入门核心原理到企业级智能交互应用实战/355 6-向量与Embeddings的定义.mp4.mp4` | 34868346 | `d68d01954cc5ee270cc829a3d48298f3e8ca4c0dddffde68dcc745456106ef76` |
+| [356](practice.md#b171) | `13 RAG 入门核心原理到企业级智能交互应用实战/356 7-千问embedding调用.mp4.mp4` | 31948977 | `279cab1e719824157e8c4d33ceaa05d132f1921e2933bee6f5e528b31e1d95d0` |
+| [357](practice.md#b172) | `13 RAG 入门核心原理到企业级智能交互应用实战/357 8-向量间的相似度计算.mp4.mp4` | 34740437 | `dd5b52f6492b3b6bedf4cd24c2a568f22abfef69fc5f864adc830df738095b66` |
+| [358](practice.md#b173) | `13 RAG 入门核心原理到企业级智能交互应用实战/358 9-根据关键字检索.mp4.mp4` | 121529811 | `d8f3e6f0f37c520282026f79f399aaf07115b3d717625a5bb7c2044aad338ee3` |
+| [359](practice.md#b174) | `13 RAG 入门核心原理到企业级智能交互应用实战/359 10-向量数据库的介绍.mp4.mp4` | 73108458 | `5bf4d4a6385970412ebcd3a3d54702b289411046aa88144ec0bf1f9f68095ce1` |
+| [360](practice.md#b175) | `13 RAG 入门核心原理到企业级智能交互应用实战/360 11-ChromaDB演示.mp4.mp4` | 114582864 | `577e485de42fdd1f391e1d41af6d041e858514349779aff72e7d7fdde5d0c8c1` |
+| [361](practice.md#b176) | `13 RAG 入门核心原理到企业级智能交互应用实战/361 12-基于向量检索的RAG实现.mp4.mp4` | 58023445 | `402bee63fd222f525cb439bc944c350e0863c3ab8a02f7b99fb19ace2fd1740f` |
+| [362](practice.md#b177) | `13 RAG 入门核心原理到企业级智能交互应用实战/362 13-基于RAG实现智能问答系统.mp4.mp4` | 78353852 | `12ae7340b60a8560d7698d47dd5cb10dd76aacf47919774245c2deeb72a5c24a` |
+| [363](practice.md#b178) | `13 RAG 入门核心原理到企业级智能交互应用实战/363 14-虚拟环境介绍.mp4.mp4` | 35244727 | `2f7d92f7a664747fa28239fef59c26ca8fe08d307d9357af1982ccde4089a46a` |
+| [364](practice.md#b179) | `13 RAG 入门核心原理到企业级智能交互应用实战/364 15-Jupyter notebook使用介绍.mp4.mp4` | 20683151 | `980b30cdb352d392d290e39b81229feded5a7fe663be3c5c261bb0ff1410e734` |
+| [365](practice.md#b180) | `13 RAG 入门核心原理到企业级智能交互应用实战/365 16-LangChain基本介绍.mp4.mp4` | 50015998 | `374e689e57b7818320086c65b366eb11856b26676f6b46f88e3fb883b65fd76b` |
+| [366](practice.md#b181) | `13 RAG 入门核心原理到企业级智能交互应用实战/366 17-LangChain核心组件介绍.mp4.mp4` | 26587042 | `ba6d72095be40d3385d028afc489e3a34bc0e926f15ad7d2397e3c7ed297e2b0` |
+| [367](practice.md#b182) | `13 RAG 入门核心原理到企业级智能交互应用实战/367 18-LangChain的基本使用.mp4.mp4` | 84498740 | `1ee75c66bacca189c99f0c6767b82991ff0368dd0f7f1fa4d44309455e091412` |
+| [326](practice.md#b183) | `14 Dify零基础教程/326 0.环境安装和本地部署Dify.mp4.mp4` | 261377917 | `bedec7facbb767fd2e413197aa40fab4f16c0c9165b78efff2aaf23bd63bad38` |
+| [327](practice.md#b184) | `14 Dify零基础教程/327 1.Ai应用的创建.mp4.mp4` | 88068157 | `8d65b17a537e5cb4f7ac05c80a4600e5400a1349d1c8ea556315d5782b6a42e9` |
+| [328](practice.md#b185) | `14 Dify零基础教程/328 2.应用工具箱 .mp4` | 2741573 | `3435cd6566fcff0aadd83706d5488a46f79b56105aaafc03ab7f7d40dc03a009` |
+| [328](practice.md#b186) | `14 Dify零基础教程/328 2.应用工具箱.mp4.mp4` | 36206648 | `f4872aecf705b447517e279b5367831fee7bb05f29f5dec8fa183d06eb1b4fe1` |
+| [329](practice.md#b187) | `14 Dify零基础教程/329 3.工作流.mp4.mp4` | 372544032 | `80ca5b4384032bfa17e674caf77b05508b77a75f8bf6ce93b0db3a4b51d997d5` |
+| [330](practice.md#b188) | `14 Dify零基础教程/330 4.知识库.mp4.mp4` | 68543465 | `e23422e89402f2503607160b4d4826d8918fc9489dcdf7082b786a50891a99cf` |
+| [331](practice.md#b189) | `14 Dify零基础教程/331 5.发布应用.mp4.mp4` | 69516108 | `7e8ae38ce3a5e5599f06d4947399e3ed193469c3d01bf390182201be197a06e6` |
+| [332](practice.md#b190) | `15 常见问题答疑/332 20250320_课程中的python项目运行方法.mp4.mp4` | 38039532 | `d90ede67d28a6de7bd1dbd8a57f3e7c55253f8861cfa77031e10e8dcf1c63a4a` |
+| [333](practice.md#b191) | `15 常见问题答疑/333 Coze自定义代码节点.mp4.mp4` | 61397728 | `e9c60d32b0833e102789869a295e5f69826b0a15acda6ec234c4f8b52de8f993` |
+| [334](practice.md#b192) | `15 常见问题答疑/334 深入浅出通俗理解什么是MCP .mp4` | 2741573 | `3435cd6566fcff0aadd83706d5488a46f79b56105aaafc03ab7f7d40dc03a009` |
+| [334](practice.md#b193) | `15 常见问题答疑/334 深入浅出通俗理解什么是MCP.mp4.mp4` | 721922720 | `49856aea1bc4882f35020033d9e27aac4821153865a235c44452eb813a4fa775` |
+| [130](practice.md#b194) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/130 重写产品经理的定义：从需求执行者到智能系统的导演.mp4` | 1167927441 | `3115088b8fd7ec2f0b6b880dfc4d6e814d3866489aad172e84d88925c4ed0c6d` |
+| [131](practice.md#b195) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/131 判断一件事是否值得智能化：从想法到ROI的计算逻辑.mp4` | 1355589184 | `768a6d7c56ed0dd481f1cbf92e7f31c7e8401a689df0b2c76276b482f968c11b` |
+| [132](practice.md#b196) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/132 让知识流动起来：设计可被调用的知识结构.mp4` | 1439387343 | `d654d4ee55ee6bbabe2b25dde3313056a6995edd9753e4e06fffb6ac3b95b303` |
+| [133](practice.md#b197) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/133 从感觉到数据：为智能系统定义可度量的价值口径.mp4` | 1207550294 | `7c46c1963f36d32c45ca2036687c837a4b9f13a8c5d41d18bc1c43884fedd4fb` |
+| [134](practice.md#b198) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/134 画出智能流程：对话、回退与责任边界的设计术.mp4` | 1162509594 | `449101fca9719ca257d8f2f32e7be1d1d7f202e592e70a0a47d3f2efca868596` |
+| [135](practice.md#b199) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/135 搭建数据脊梁：让系统拥有可学习的知识底座.mp4` | 1176823917 | `a56f31a8bfb4d1bb0cb2be21cdac747b1786014867808e5d58aeaee126011906` |
+| [136](practice.md#b200) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/136 让系统理解你：提示词设计的产品思维.mp4` | 1401839185 | `342f5a1110d29a3c9636317949bc5ecf5d91cd284fb26e4e4c6917a944f793a8` |
+| [137](practice.md#b201) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/137 原型不是Demo：用可执行逻辑验证可行性.mp4` | 1060718164 | `c907d36800b7f2788db7e1ed2365683a45b8600fcd62fbfd4312afe7af98141f` |
+| [138](practice.md#b202) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/138 写出可落地的PRD：让每一行描述都能被模型执行.mp4` | 1222631492 | `3cf676f4164310f156e193c673861eca024c32c622826a02f2fb934cf6078df0` |
+| [139](practice.md#b203) | `咕泡第五期课件资料/07 第七章 【产品篇】AI-Native产品设计_0104185132/139 用数据回答质疑：如何拆解“贵、准、安全”三种挑战.mp4.mp4` | 604068047 | `a824eee49dd21c380dfb79ba30c51f30cf035f2dfbb9f16e94dc28535e188dbe` |
+
 ## 下载中的文件
 
-快照时仅登记路径。
+快照时下列临时文件均为配套资料。
 
-- `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/164 _ollama+deepseek+anythingllm.mp4.mp4.baiduyun.p.downloading`
-- `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/165 2月21日 Window环境Deepseek+Ollama+Dify搭建个人旅行助手-1.mp4.mp4.baiduyun.p.downloading`
-- `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/166 2月22日Ubuntu+Deepseek-R1+Ollama+Dify实现旅行助手Agent-1.mp4.mp4.baiduyun.p.downloading`
-- `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/167 【粗剪】DeepSeek-R1+VLLM本地部署保姆级攻略.mp4.mp4.baiduyun.p.downloading`
-- `09 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署/168 Ubuntu24环境下部署Video-LLaVA-2视频理解大模型.mp4.mp4.baiduyun.p.downloading`
+- `咕泡第五期课件资料/10. 第十章 第一模块：Python快速入门/Python基础/pycharm-2025.2.3-75fd5d838fed.exe.qkdownloading`
+- `咕泡第五期课件资料/02+03. 第二章&第三章课件资料/11.【MCP模型上下文协议概述与应用实战】/Trae CN-Setup-x64-d07062bbb9b0.exe.qkdownloading`
+- `咕泡第五期课件资料/02+03. 第二章&第三章课件资料/4.【自动化AI工作流原理与实战】和【Dify快速入门到应用实战】和【N8N与RAG应用于实战】/提示词应用技巧及案例/AI绘画类提示词/幻想类关键词/关键词249-3e92bb0d33bf.xlsx.qkdownloading`
+- `咕泡第五期课件资料/02+03. 第二章&第三章课件资料/1.【大模型应用开发基础】和【大模型核心概念和基础原理】/拓展资料/202506月更新-2025大模型架构创新研究报告-89aa895bd02e.pdf.qkdownloading`
 
 ## 配套文件
 
-- `咕泡第五期课件资料/05. 第四章&第五章 第四阶段（L4）AI大模型的企业级项目实战/【打造高性能知识增强RAG系统】资料/rag_lecture_materials/materials/__init__.py`（0 字节）
-- `咕泡第五期课件资料/05. 第四章&第五章 第四阶段（L4）AI大模型的企业级项目实战/【MCP+LangGraph构建专属ChatBl数据分析智能助手】资料/langGraph_agent/smart_data_analysis_assistant/mcp_server/__init__.py`（0 字节）
-- `咕泡第五期课件资料/02+03. 第二章&第三章课件资料/6.【Embeddings和向量数据库】/RagHop/knowledge_base.txt`（0 字节）
-- `咕泡第五期课件资料/02+03. 第二章&第三章课件资料/6.【Embeddings和向量数据库】/RagHop/requirements.txt`（201 字节）
-- `咕泡第五期课件资料/02+03. 第二章&第三章课件资料/6.【Embeddings和向量数据库】/RagHop/text2vec.py`（6612 字节）
+共 788 个，以下按课件目录统计，包含空文件和缓存。详见 [Notebook 索引](notebooks.md)。第 13 课对应的源码可在 `咕泡第五期课件资料/02+03. 第二章&第三章课件资料/6.【Embeddings和向量数据库】/RagHop/text2vec.py` 查阅。
+
+| 课件资料子目录 | 文件 | Python | Notebook（含检查点） | PDF |
+|---|---:|---:|---:|---:|
+| `01. 第一章 【导学篇】：0基础学习导入` | 2 | 0 | 0 | 2 |
+| `02+03. 第二章&第三章课件资料` | 559 | 20 | 0 | 42 |
+| `05. 第四章&第五章 第四阶段（L4）AI大模型的企业级项目实战` | 125 | 58 | 0 | 7 |
+| `06. 第六章 第五阶段（L5）：从模型训练到模型微调入门到精通` | 23 | 3 | 5 | 0 |
+| `08. 第八章 【应用篇】：小白从0到1玩转Al Agent独立搭建个性化的智能体应用` | 1 | 0 | 0 | 0 |
+| `09. 第九章 【部署篇】：从0到1实现AI大模型及各类开源组件的环境部署` | 8 | 0 | 0 | 8 |
+| `10. 第十章 第一模块：Python快速入门` | 4 | 0 | 1 | 0 |
+| `11. 第十一章 【基础篇】：Python数据科学必备工具包实战` | 13 | 0 | 8 | 0 |
+| `12. 第十二章 【实战篇】：LangChain 零基础入门到企业级应用实战` | 49 | 0 | 43 | 0 |
+| `13. 第十三章 Dify零基础教程` | 2 | 0 | 0 | 0 |
+| `14. 第十四章 常见问题答疑` | 2 | 0 | 0 | 0 |
