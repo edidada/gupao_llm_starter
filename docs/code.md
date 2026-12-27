@@ -53,6 +53,40 @@ def get_weather_response(user_query, client, api_key):
 
 模型给出函数名和 JSON 参数，应用检查函数名后才发起网络请求。原片还有退出交互循环的分支，这里只保留单次处理。
 
+## 05 · 提示词库与电商客服
+
+源文件 [05 提示词工程(Prompt Engineering).mp4](videos.md#v05)。00:59:44 是 DeepSeek 提示词库中的客户端配置。画面没有展示全部初始化代码，下面用环境变量补齐密钥参数。
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    base_url="https://api.deepseek.com/",
+    api_key=os.environ["DEEPSEEK_API_KEY"],
+)
+```
+
+02:02:37 的《提示词工程讲义.md》是另一段独立示例。它使用 gpt-4o-mini，须单独提供能调用该模型的客户端。下面压缩了系统提示词，保留字段和缺失信息处理规则。
+
+```python
+system_prompt = """你是电商平台的智能客服。用 JSON 返回 answer 和 confidence。
+answer 是简洁专业的回复，confidence 是 0 到 1 之间的小数。
+缺少必要信息时，请礼貌地引导用户补充。"""
+
+def chatbot(user_input, client):
+    response = client.chat.completions.create(
+        model="gpt-4o-mini",
+        messages=[
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_input},
+        ],
+    )
+    return response.choices[0].message.content
+```
+
+课堂输入是“帮我查一下订单”。应追问订单号。函数返回文本，调用者还需检查 JSON 是否可解析、字段是否齐全。
+
 ## 08 · Coze 格式化描述词
 
 源文件 [08 掌握Coze玩转Al大模型应用.mp4](videos.md#v08)，01:29:44，工作流 `biaoqingbao_0919_1` 的“格式化描述词”节点。画面中有 Args 和 Promise 类型标注，下方改成普通 JavaScript，保留返回数组的方式。输入为多行文本，空白行跳过，每个非空行成为一条图像描述。
@@ -69,6 +103,29 @@ async function main({ params }) {
 ```
 
 例如传入 `{params: {infos: "猫咪\n\n小狗"}}`，会得到两条描述词。接入后续批处理节点前，检查节点声明的输出是否为数组。
+
+## 09 · 旅行工作流与数据库函数
+
+源文件 [09 自动化AI工作流原理与实战.mp4](videos.md#v09)。01:20:52 的《Dify工作流编写要点.md》给出端到端设计示例。以下选取可辨认的旅行请求字段，日期键统一为下划线写法。
+
+```json
+{
+  "start_date": "2025-10-02",
+  "end_date": "2025-10-06",
+  "budget_cny": 12000,
+  "preferences": ["美食", "亲子", "避免红眼航班", "步行少"]
+}
+```
+
+响应示例按日期组织，包含酒店候选、航班候选和景点闭馆信息。可用“有景点当天闭馆”作为调试用例，确认推荐结果已排除该景点。
+
+01:27:20 的 Supabase 函数编辑器显示 PL/pgSQL 条件片段，返回类型为 jsonb。下方补全被截断的异常提示。画面没有给出完整函数，不能把前缀判断当作数据库权限控制。
+
+```sql
+IF upper(trim(clean_query)) NOT LIKE 'SELECT%' THEN
+    RAISE EXCEPTION 'Only SELECT statements are allowed';
+END IF;
+```
 
 ## 13 · RAG 文档问答
 
