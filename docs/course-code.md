@@ -21,6 +21,8 @@
 - `langGraph_code.py` 中原本位于模块顶层的异步循环已移入 `stream_dialogue()`，通过主程序入口调用。原讲义中仍有顺序执行的交互代码、机器专用路径与外部服务依赖。
 - 未收录视频、整包、安装器、Neo4j/JDK 发行包、node_modules、IDE 缓存等。仅保留部分配套数据，Pandas 的 `game_logs.csv` 超过 100 MiB，需从本地 Pandas 压缩包读取。
 
+Ollama 的 [Modulefile](../course/06/【大模型高效部署与应用】资料/ollama相关代码/Modulefile) 沿用原文件名，基于 qwen3:0.6b。
+
 ## GPU 与服务依赖
 
 | 代码入口 | 硬件与验证条件 |
@@ -38,5 +40,6 @@
 
 - 编译全部 Python，检查全部 PHP 语法并运行登出脚本。读取所有 Notebook 的 JSON 和单元结构，解析 YAML。18 个扩展名为 yml 的下载件实际是 HTML，单独报告，无法作为工作流导入。
 - [CPU 测试](../scripts/check_course.py)运行前缀树排序和未命中查询、Python 循环、NumPy 排序、LangGraph 条件分支和并行汇合。跳过安装命令和在线绘图。股票示例仅抽取原移动平均函数，用原工作簿与 NumPy 卷积对照，避免模块顶层的绝对路径与其他副作用。
+- [RagHop CPU 测试](../scripts/check_rag_cpu.py)导入原始 text2vec.py，阻止网络连接，使用 PyTorch CPU 验证填充掩码、全空输入、余弦相似度和单向量边界。未测试模型加载与嵌入接口。
 - 对 Incident_all 的 Vue 前端安装锁定依赖、构建并通过本地 HTTP 请求检查首页。未连接 Neo4j 后端或进行浏览器交互测试。
 - CI 不启动付费 API、外部数据库、Dify 平台、交互式服务或 GPU 训练。编译与结构检查通过不能证明这些项目端到端可用。
