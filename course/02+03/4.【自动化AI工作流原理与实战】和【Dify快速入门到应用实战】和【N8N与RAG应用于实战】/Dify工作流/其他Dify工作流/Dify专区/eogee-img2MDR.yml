@@ -1,0 +1,776 @@
+app:
+  description: eogee.com 上传报告图片后生成初步医疗诊断报告（Medical Diagnostic Recommendations）
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: advanced-chat
+  name: eogee-img2MDR
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/ollama:0.0.3@9ded90ac00e8510119a24be7396ba77191c9610d5e1e29f59d68fa1229822fc7
+kind: app
+version: 0.1.5
+workflow:
+  conversation_variables:
+  - description: 判定是否正确执行整个任务流
+    id: f5ceacdd-617c-43b9-905d-ed45dc934f5e
+    name: isRight
+    selector:
+    - conversation
+    - isRight
+    value: 0
+    value_type: number
+  - description: 任务流类型
+    id: d46a4e8d-bb83-47d9-94a3-8f3a0d01809e
+    name: type
+    selector:
+    - conversation
+    - type
+    value: ''
+    value_type: string
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions: []
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - remote_url
+      - local_file
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 1
+    opening_statement: 您好，我是您的**医疗检查报告初步判定**助手，请选择或输入您上传的报告类型：
+    retriever_resource:
+      enabled: false
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions:
+    - 血常规报告
+    - 尿常规报告
+    - 甲状腺功能测定
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      autoPlay: enabled
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInLoop: false
+        sourceType: document-extractor
+        targetType: llm
+      id: 1742076173349-source-llm-target
+      selected: false
+      source: '1742076173349'
+      sourceHandle: source
+      target: llm
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1742084549911-source-answer-target
+      selected: false
+      source: '1742084549911'
+      sourceHandle: source
+      target: answer
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: question-classifier
+      id: llm-source-1742085295826-target
+      selected: false
+      source: llm
+      sourceHandle: source
+      target: '1742085295826'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: answer
+      id: 1742085295826-2-1742085372669-target
+      selected: false
+      source: '1742085295826'
+      sourceHandle: '2'
+      target: '1742085372669'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: assigner
+        targetType: document-extractor
+      id: 1742086390291-source-1742076173349-target
+      selected: false
+      source: '1742086390291'
+      sourceHandle: source
+      target: '1742076173349'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: assigner
+      id: 1742087600288-true-1742086390291-target
+      selected: false
+      source: '1742087600288'
+      sourceHandle: 'true'
+      target: '1742086390291'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: llm
+      id: 1742085295826-1-1742084549911-target
+      selected: false
+      source: '1742085295826'
+      sourceHandle: '1'
+      target: '1742084549911'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: answer
+        targetType: assigner
+      id: answer-source-1742088508169-target
+      selected: false
+      source: answer
+      sourceHandle: source
+      target: '1742088508169'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: document-extractor
+      id: 1742087600288-false-17420886954010-target
+      selected: false
+      source: '1742087600288'
+      sourceHandle: 'false'
+      target: '17420886954010'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: document-extractor
+        targetType: llm
+      id: 17420886954010-source-17420887367620-target
+      selected: false
+      source: '17420886954010'
+      sourceHandle: source
+      target: '17420887367620'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: llm
+      id: 17420887367620-source-17420888963760-target
+      source: '17420887367620'
+      sourceHandle: source
+      target: '17420888963760'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 17420888963760-source-1742089010252-target
+      source: '17420888963760'
+      sourceHandle: source
+      target: '1742089010252'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: question-classifier
+      id: 1742045871990-source-1742091485679-target
+      source: '1742045871990'
+      sourceHandle: source
+      target: '1742091485679'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: if-else
+      id: 1742091485679-1-1742087600288-target
+      source: '1742091485679'
+      sourceHandle: '1'
+      target: '1742087600288'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: answer
+      id: 1742091485679-2-1742091531113-target
+      source: '1742091485679'
+      sourceHandle: '2'
+      target: '1742091531113'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: ''
+        selected: false
+        title: 开始
+        type: start
+        variables:
+        - allowed_file_extensions: []
+          allowed_file_types:
+          - image
+          - video
+          allowed_file_upload_methods:
+          - local_file
+          - remote_url
+          label: imgorvideo
+          max_length: 48
+          options: []
+          required: true
+          type: file
+          variable: imgorvideo
+      height: 89
+      id: '1742045871990'
+      position:
+        x: 30
+        y: 285.5
+      positionAbsolute:
+        x: 30
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1742045871990'
+          - imgorvideo
+        desc: ''
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            ### 身份
+
+            你是一名医生
+
+
+            ### 工作内容
+
+            你需要判定用户提交的图片中的内容是否为{{#conversation.type#}}，如果不是，请直接说明无法分析图片中的内容；如果是，请仔细分析图中哪些指标不正常'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gemma3:12b
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: dc95f77a-610a-40eb-a5f5-2ea126b66358
+          role: system
+          text: ''
+        retry_config:
+          max_retries: 3
+          retry_enabled: false
+          retry_interval: 1000
+        selected: false
+        title: 报告图片分析
+        type: llm
+        variables: []
+        vision:
+          configs:
+            detail: high
+            variable_selector:
+            - '1742045871990'
+            - imgorvideo
+          enabled: true
+      height: 89
+      id: llm
+      position:
+        x: 1545
+        y: 285.5
+      positionAbsolute:
+        x: 1545
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: '{{#1742084549911.text#}}'
+        desc: ''
+        selected: false
+        title: 报告内容输出
+        type: answer
+        variables: []
+      height: 104
+      id: answer
+      position:
+        x: 2454
+        y: 285.5
+      positionAbsolute:
+        x: 2454
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        is_array_file: true
+        selected: false
+        title: 图片提取
+        type: document-extractor
+        variable_selector:
+        - sys
+        - files
+      height: 91
+      id: '1742076173349'
+      position:
+        x: 1242
+        y: 285.5
+      positionAbsolute:
+        x: 1242
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - llm
+          - text
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: df1e6ca9-5db6-4804-a663-1eee4e43db61
+          role: system
+          text: '{{#context#}}请根据此内容给出诊断内容'
+        selected: false
+        title: 生成报告分析
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1742084549911'
+      position:
+        x: 2151
+        y: 285.5
+      positionAbsolute:
+        x: 2151
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        classes:
+        - id: '1'
+          name: 匹配
+        - id: '2'
+          name: 不匹配
+        desc: ''
+        instruction: ''
+        instructions: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        query_variable_selector:
+        - llm
+        - text
+        selected: false
+        title: 判定是否匹配
+        topics: []
+        type: question-classifier
+        vision:
+          enabled: false
+      height: 171
+      id: '1742085295826'
+      position:
+        x: 1848
+        y: 285.5
+      positionAbsolute:
+        x: 1848
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: 对不起，您上传的图片或视频不是**医疗检查报告**或与所选类型**不匹配**！无法为您进一步判定，请确认您上传的内容是否有误或再次输入您的报告类型😊
+        desc: ''
+        selected: false
+        title: 报错
+        type: answer
+        variables: []
+      height: 165
+      id: '1742085372669'
+      position:
+        x: 2151
+        y: 414.5
+      positionAbsolute:
+        x: 2151
+        y: 414.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        items:
+        - input_type: variable
+          operation: over-write
+          value:
+          - sys
+          - query
+          variable_selector:
+          - conversation
+          - type
+          write_mode: over-write
+        selected: false
+        title: 确认任务类型
+        type: assigner
+        version: '2'
+      height: 87
+      id: '1742086390291'
+      position:
+        x: 939
+        y: 285.5
+      positionAbsolute:
+        x: 939
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: ≠
+            id: 24291998-8c0e-4fb9-80f6-097f0905f793
+            value: '1'
+            varType: number
+            variable_selector:
+            - conversation
+            - isRight
+          id: 'true'
+          logical_operator: and
+        desc: ''
+        selected: false
+        title: 判定首轮是否匹配成功判定
+        type: if-else
+      height: 125
+      id: '1742087600288'
+      position:
+        x: 636
+        y: 285.5
+      positionAbsolute:
+        x: 636
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        items:
+        - input_type: constant
+          operation: set
+          value: 1
+          variable_selector:
+          - conversation
+          - isRight
+          write_mode: over-write
+        selected: false
+        title: 匹配成功变量赋值
+        type: assigner
+        version: '2'
+      height: 87
+      id: '1742088508169'
+      position:
+        x: 2757
+        y: 285.5
+      positionAbsolute:
+        x: 2757
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        is_array_file: true
+        selected: false
+        title: 图片提取-其他轮次
+        type: document-extractor
+        variable_selector:
+        - sys
+        - files
+      height: 91
+      id: '17420886954010'
+      position:
+        x: 939
+        y: 461
+      positionAbsolute:
+        x: 939
+        y: 461
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1742045871990'
+          - imgorvideo
+        desc: ''
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            ### 身份
+
+            你是一名医生
+
+
+            ### 工作内容
+
+            请仔细分析图中哪些指标不正常'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gemma3:12b
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: dc95f77a-610a-40eb-a5f5-2ea126b66358
+          role: system
+          text: ''
+        retry_config:
+          max_retries: 3
+          retry_enabled: false
+          retry_interval: 1000
+        selected: true
+        title: 报告图片分析-其他轮次
+        type: llm
+        variables: []
+        vision:
+          configs:
+            detail: high
+            variable_selector:
+            - '1742045871990'
+            - imgorvideo
+          enabled: true
+      height: 89
+      id: '17420887367620'
+      position:
+        x: 1242
+        y: 464
+      positionAbsolute:
+        x: 1242
+        y: 464
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '17420887367620'
+          - text
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: df1e6ca9-5db6-4804-a663-1eee4e43db61
+          role: system
+          text: '{{#context#}}请根据此内容及用户的提问{{#sys.query#}}给出建议'
+        selected: false
+        title: 内容分析-其他轮次
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '17420888963760'
+      position:
+        x: 1545
+        y: 463
+      positionAbsolute:
+        x: 1545
+        y: 463
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: '{{#17420888963760.text#}}'
+        desc: ''
+        selected: false
+        title: 内容输出-其他轮次
+        type: answer
+        variables: []
+      height: 104
+      id: '1742089010252'
+      position:
+        x: 1848
+        y: 496.5
+      positionAbsolute:
+        x: 1848
+        y: 496.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        classes:
+        - id: '1'
+          name: 医疗领域
+        - id: '2'
+          name: 不是医疗领域
+        desc: ''
+        instructions: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: gemma3:12b
+          provider: langgenius/ollama/ollama
+        query_variable_selector:
+        - '1742045871990'
+        - sys.query
+        selected: false
+        title: 是否医疗领域判定
+        topics: []
+        type: question-classifier
+        vision:
+          enabled: false
+      height: 171
+      id: '1742091485679'
+      position:
+        x: 333
+        y: 285.5
+      positionAbsolute:
+        x: 333
+        y: 285.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: 您的提问不是**医疗领域**的内容，无法为您解答，感谢您的支持😊
+        desc: ''
+        selected: false
+        title: 直接回复 4
+        type: answer
+        variables: []
+      height: 117
+      id: '1742091531113'
+      position:
+        x: 636
+        y: 450.5
+      positionAbsolute:
+        x: 636
+        y: 450.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    viewport:
+      x: -1441.73298906878
+      y: -333.22715433918154
+      zoom: 1.3947436663504063

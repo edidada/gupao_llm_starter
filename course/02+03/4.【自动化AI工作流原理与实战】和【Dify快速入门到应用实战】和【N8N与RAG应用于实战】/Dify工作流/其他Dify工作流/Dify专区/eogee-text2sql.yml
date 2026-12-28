@@ -1,0 +1,380 @@
+app:
+  description: eogee.com 语义转sql-实现在大模型对大量关联数据表中查询数据
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: workflow
+  name: eogee-text2sql
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/ollama:0.0.3@9ded90ac00e8510119a24be7396ba77191c9610d5e1e29f59d68fa1229822fc7
+kind: app
+version: 0.1.5
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        sourceType: http-request
+        targetType: end
+      id: 1740683877585-source-1740348321210-target
+      source: '1740683877585'
+      sourceHandle: source
+      target: '1740348321210'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        sourceType: llm
+        targetType: http-request
+      id: 1740683000950-source-1740683877585-target
+      source: '1740683000950'
+      sourceHandle: source
+      target: '1740683877585'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        sourceType: llm
+        targetType: http-request
+      id: 1741382047897-source-1741382122653-target
+      source: '1741382047897'
+      sourceHandle: source
+      target: '1741382122653'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        sourceType: http-request
+        targetType: llm
+      id: 1741382122653-source-1740683000950-target
+      source: '1741382122653'
+      sourceHandle: source
+      target: '1740683000950'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: start
+        targetType: llm
+      id: 1740346949955-source-1741382047897-target
+      source: '1740346949955'
+      sourceHandle: source
+      target: '1741382047897'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: ''
+        selected: false
+        title: 开始
+        type: start
+        variables:
+        - label: 语义查询
+          max_length: 48
+          options: []
+          required: true
+          type: text-input
+          variable: content
+      height: 89
+      id: '1740346949955'
+      position:
+        x: 500.41535529985094
+        y: 246
+      positionAbsolute:
+        x: 500.41535529985094
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        outputs:
+        - value_selector:
+          - '1740683877585'
+          - body
+          variable: text
+        selected: false
+        title: 结束
+        type: end
+      height: 89
+      id: '1740348321210'
+      position:
+        x: 1879.8401551000773
+        y: 246
+      positionAbsolute:
+        x: 1879.8401551000773
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - edition_type: basic
+          id: 0611dcdd-d766-47f7-9f7f-a125761db631
+          role: system
+          text: '## 角色
+
+            你是一名数据分析师
+
+
+            ## 工作内容
+
+            你需要实现将用户输入的内容转换为SQL查询语句去MySql数据库中查找数据
+
+
+            ## 被查询的数据表的结构
+
+            {{#1741382122653.body#}}
+
+
+            ## 你可以使用的其他方法
+
+            用户输入类似于“求和”或“总和”时，则在sql语句中使用SUM()。
+
+            用户输入类似于“平均数”或“平均”时，在在sql语句中使用AVG()。
+
+
+            ## 要求
+
+            1.如果用户输入的内容无法生成为sql语句，请直接说“抱歉，该命令无法形成数据库查询操作”。
+
+            2.当可以生成sql语句时，请确保输出的内容为完整正确的sql语句，不要输出此外的其他任何字符，确保你生成的内容用户可以直接执行查询操作。
+
+            3.对于字符串内容的查询请使用LIKE操作而不是等于操作。
+
+            4.每次回答只生成一条sql语句。
+
+            {{#1740346949955.content#}}'
+        selected: false
+        title: 获取具体查询语句
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1740683000950'
+      position:
+        x: 1324.245202072797
+        y: 246
+      positionAbsolute:
+        x: 1324.245202072797
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - id: key-value-1
+            key: db_name
+            type: text
+            value: tosql
+          - id: key-value-2
+            key: sql_query
+            type: text
+            value: '{{#1740683000950.text#}}'
+          - id: key-value-3
+            key: ''
+            type: text
+            value: ''
+          type: form-data
+        desc: ''
+        headers: ''
+        method: post
+        params: ''
+        retry_config:
+          max_retries: 3
+          retry_enabled: true
+          retry_interval: 100
+        selected: false
+        timeout:
+          max_connect_timeout: 0
+          max_read_timeout: 0
+          max_write_timeout: 0
+        title: HTTP 请求
+        type: http-request
+        url: http://host.docker.internal:8081/
+        variables: []
+      height: 134
+      id: '1740683877585'
+      position:
+        x: 1595.0577483940272
+        y: 246
+      positionAbsolute:
+        x: 1595.0577483940272
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: e1e6f3a2-4782-4d58-8c96-abab49659c69
+          role: system
+          text: "## 角色\n\n你是一名数据库管理员\n\n## 工作内容\n\n你需要先判定我提问的内容的主体是什么，并根据我给出的下面的数据表结构内容生成检索对应table_name的table_structure中的内容的mysql查询语句\n\
+            \n## 被查询的数据表的结构\n\nCREATE TABLE `data_table_structure` (\n\t`id` VARCHAR(50)\
+            \ NULL DEFAULT NULL COMMENT 'ID',\n\t`table_name` VARCHAR(50) NULL DEFAULT\
+            \ NULL COMMENT '数据表名',\n\t`table_structure` VARCHAR(50) NULL DEFAULT NULL\
+            \ COMMENT '数据表结构',\n\t`foreign_key` VARCHAR(50) NULL DEFAULT NULL COMMENT\
+            \ '外键'\n\t)\n\tCOMMENT='数据表结构'\n\tCOLLATE='utf8_unicode_ci'\n;\n\t\t\t\
+            \t\t\n## 你可选的数据表\n\n| id | table_name |\n| --- | --- |\n| 1 | users |\n\
+            | 2 | orders |\n| 3 | goods|\n\n## 主要目的\n\n你生成的sql语句不是直接用于查询数据而是获取数据表结构。\n\
+            \n例如：\n我输入：张三几岁了\n你输出：SELECT table_structure FROM data_table_structure\
+            \ WHERE table_name = 'users';\n\n## 要求\n\n1.如果用户输入的内容无法生成为sql语句，请直接说“抱歉，该命令无法形成数据库查询操作”。\n\
+            2.当可以生成sql语句时，请确保输出的内容为完整正确的sql语句，不要输出此外的其他任何字符，确保你生成的内容用户可以直接执行查询操作。\n\
+            3.每次回答只生成一条sql语句。\n{{#1740346949955.content#}}"
+        selected: true
+        title: 获取表结构
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1741382047897'
+      position:
+        x: 777.8492608771555
+        y: 246
+      positionAbsolute:
+        x: 777.8492608771555
+        y: 246
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        authorization:
+          config: null
+          type: no-auth
+        body:
+          data:
+          - id: key-value-35
+            key: db_name
+            type: text
+            value: tosql
+          - id: key-value-36
+            key: sql_query
+            type: text
+            value: '{{#1741382047897.text#}}'
+          - id: key-value-37
+            key: ''
+            type: text
+            value: ''
+          type: form-data
+        desc: ''
+        headers: ''
+        method: post
+        params: ''
+        retry_config:
+          max_retries: 3
+          retry_enabled: true
+          retry_interval: 100
+        selected: false
+        timeout:
+          max_connect_timeout: 0
+          max_read_timeout: 0
+          max_write_timeout: 0
+        title: 表结构结果
+        type: http-request
+        url: http://host.docker.internal:8081/
+        variables: []
+      height: 134
+      id: '1741382122653'
+      position:
+        x: 1052.7097324369445
+        y: 246
+      positionAbsolute:
+        x: 1052.7097324369445
+        y: 246
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    viewport:
+      x: -177.00635566759195
+      y: -6.3145125065274215
+      zoom: 0.9201876506248791

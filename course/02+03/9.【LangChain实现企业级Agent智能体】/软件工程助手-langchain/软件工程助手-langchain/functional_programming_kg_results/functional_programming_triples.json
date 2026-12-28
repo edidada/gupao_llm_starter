@@ -1,0 +1,651 @@
+[
+  {
+    "subject": {
+      "name": "函数式编程",
+      "type": "概念"
+    },
+    "predicate": "包含",
+    "object": {
+      "name": "教科书语言",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式编程",
+      "type": "概念"
+    },
+    "predicate": "应用",
+    "object": {
+      "name": "复杂系统",
+      "type": "工件"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式编程",
+      "type": "方法"
+    },
+    "predicate": "实现",
+    "object": {
+      "name": "编程的方法",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "指令式编程",
+      "type": "方法"
+    },
+    "predicate": "属于",
+    "object": {
+      "name": "编程的方法",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式编程",
+      "type": "方法"
+    },
+    "predicate": "从何而来",
+    "object": {
+      "name": "柏拉图",
+      "type": "角色"
+    }
+  },
+  {
+    "subject": {
+      "name": "柏拉图",
+      "type": "人物"
+    },
+    "predicate": "讨论",
+    "object": {
+      "name": "哲学",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "小男仆",
+      "type": "人物"
+    },
+    "predicate": "回答",
+    "object": {
+      "name": "‘差不多一样高’是无法分辨出差别",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "柏拉图",
+      "type": "人物"
+    },
+    "predicate": "提出",
+    "object": {
+      "name": "完美模型",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "完美模型",
+      "type": "概念"
+    },
+    "predicate": "存在于",
+    "object": {
+      "name": "另一个世界",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "完美圆形",
+      "type": "概念"
+    },
+    "predicate": "可以用公式描述",
+    "object": {
+      "name": "完美圆形",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "数学",
+      "type": "概念"
+    },
+    "predicate": "描述",
+    "object": {
+      "name": "宇宙",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "数理哲学",
+      "type": "概念"
+    },
+    "predicate": "属于",
+    "object": {
+      "name": "哲学",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "数学",
+      "type": "概念"
+    },
+    "predicate": "属于",
+    "object": {
+      "name": "形式系统",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "俄罗斯方块",
+      "type": "工件"
+    },
+    "predicate": "属于",
+    "object": {
+      "name": "形式系统",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "圆形",
+      "type": "概念"
+    },
+    "predicate": "属于",
+    "object": {
+      "name": "形式系统",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "形式系统",
+      "type": "概念"
+    },
+    "predicate": "实现",
+    "object": {
+      "name": "俄罗斯方块",
+      "type": "工件"
+    }
+  },
+  {
+    "subject": {
+      "name": "超级鼻子",
+      "type": "工具"
+    },
+    "predicate": "使用",
+    "object": {
+      "name": "形式系统",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "阿隆佐",
+      "type": "角色"
+    },
+    "predicate": "参与",
+    "object": {
+      "name": "lambda演算",
+      "type": "模型"
+    }
+  },
+  {
+    "subject": {
+      "name": "lambda演算",
+      "type": "模型"
+    },
+    "predicate": "定义",
+    "object": {
+      "name": "形式系统",
+      "type": "模型"
+    }
+  },
+  {
+    "subject": {
+      "name": "lambda演算",
+      "type": "模型"
+    },
+    "predicate": "实现",
+    "object": {
+      "name": "编程语言",
+      "type": "技术"
+    }
+  },
+  {
+    "subject": {
+      "name": "lambda演算",
+      "type": "模型"
+    },
+    "predicate": "包含",
+    "object": {
+      "name": "函数",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数",
+      "type": "概念"
+    },
+    "predicate": "定义",
+    "object": {
+      "name": "参数是函数，返回值也是函数",
+      "type": "原则"
+    }
+  },
+  {
+    "subject": {
+      "name": "ki/Lambda",
+      "type": "概念"
+    },
+    "predicate": "定义",
+    "object": {
+      "name": "系统",
+      "type": "系统"
+    }
+  },
+  {
+    "subject": {
+      "name": "阿隆佐·邱奇",
+      "type": "角色"
+    },
+    "predicate": "创建",
+    "object": {
+      "name": "ki/Lambda",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "艾伦·图灵",
+      "type": "角色"
+    },
+    "predicate": "参与",
+    "object": {
+      "name": "类似的研究",
+      "type": "研究"
+    }
+  },
+  {
+    "subject": {
+      "name": "图灵机",
+      "type": "概念"
+    },
+    "predicate": "定义",
+    "object": {
+      "name": "系统",
+      "type": "系统"
+    }
+  },
+  {
+    "subject": {
+      "name": "图灵机",
+      "type": "概念"
+    },
+    "predicate": "结合",
+    "object": {
+      "name": "lambda演算",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "IBM Mark一号",
+      "type": "工件"
+    },
+    "predicate": "用于",
+    "object": {
+      "name": "计算发射数据表",
+      "type": "任务"
+    }
+  },
+  {
+    "subject": {
+      "name": "1949年第一台电子离散变量自动计算机",
+      "type": "工件"
+    },
+    "predicate": "基于",
+    "object": {
+      "name": "冯·诺伊曼设计架构",
+      "type": "技术"
+    }
+  },
+  {
+    "subject": {
+      "name": "John McCarthy",
+      "type": "角色"
+    },
+    "predicate": "参与",
+    "object": {
+      "name": "阿隆佐的成果",
+      "type": "成果"
+    }
+  },
+  {
+    "subject": {
+      "name": "John McCarthy",
+      "type": "人物"
+    },
+    "predicate": "创建",
+    "object": {
+      "name": "Lisp",
+      "type": "语言"
+    }
+  },
+  {
+    "subject": {
+      "name": "Lisp",
+      "type": "语言"
+    },
+    "predicate": "实现",
+    "object": {
+      "name": "阿隆佐的lambda演算",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "Lisp机",
+      "type": "工件"
+    },
+    "predicate": "生成",
+    "object": {
+      "name": "一些程序员",
+      "type": "角色"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式编程",
+      "type": "概念"
+    },
+    "predicate": "实现",
+    "object": {
+      "name": "阿隆佐的思想",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式编程",
+      "type": "概念"
+    },
+    "predicate": "解决",
+    "object": {
+      "name": "计算问题",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数",
+      "type": "概念"
+    },
+    "predicate": "作为",
+    "object": {
+      "name": "函数式编程的基础元素",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "变量",
+      "type": "概念"
+    },
+    "predicate": "在函数式编程中代表",
+    "object": {
+      "name": "某个表达式",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "变量",
+      "type": "概念"
+    },
+    "predicate": "不能被修改",
+    "object": {
+      "name": "",
+      "type": ""
+    }
+  },
+  {
+    "subject": {
+      "name": "变量",
+      "type": "概念"
+    },
+    "predicate": "只能被赋一次初值",
+    "object": {
+      "name": "",
+      "type": ""
+    }
+  },
+  {
+    "subject": {
+      "name": "Java中的变量",
+      "type": "工件"
+    },
+    "predicate": "声明为",
+    "object": {
+      "name": "final",
+      "type": "技术"
+    }
+  },
+  {
+    "subject": {
+      "name": "C++中的变量",
+      "type": "工件"
+    },
+    "predicate": "声明为",
+    "object": {
+      "name": "const",
+      "type": "技术"
+    }
+  },
+  {
+    "subject": {
+      "name": "FP中的变量",
+      "type": "概念"
+    },
+    "predicate": "默认为",
+    "object": {
+      "name": "final",
+      "type": "技术"
+    }
+  },
+  {
+    "subject": {
+      "name": "符号",
+      "type": "概念"
+    },
+    "predicate": "替代",
+    "object": {
+      "name": "变量",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "指令式编程",
+      "type": "技术"
+    },
+    "predicate": "能做到",
+    "object": {
+      "name": "函数式编程",
+      "type": "技术"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数",
+      "type": "概念"
+    },
+    "predicate": "保存状态",
+    "object": {
+      "name": "",
+      "type": ""
+    }
+  },
+  {
+    "subject": {
+      "name": "递归函数",
+      "type": "概念"
+    },
+    "predicate": "用来",
+    "object": {
+      "name": "反转一个Java的字符串",
+      "type": "任务"
+    }
+  },
+  {
+    "subject": {
+      "name": "reverse",
+      "type": "方法"
+    },
+    "predicate": "实现",
+    "object": {
+      "name": "String reverse(String arg)",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "reverse",
+      "type": "方法"
+    },
+    "predicate": "依赖",
+    "object": {
+      "name": "arg.length",
+      "type": "属性"
+    }
+  },
+  {
+    "subject": {
+      "name": "reverse",
+      "type": "方法"
+    },
+    "predicate": "依赖",
+    "object": {
+      "name": "arg.substring(1, arg.length)",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "reverse",
+      "type": "方法"
+    },
+    "predicate": "依赖",
+    "object": {
+      "name": "arg.substring(0, 1)",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "reverse",
+      "type": "方法"
+    },
+    "predicate": "消耗",
+    "object": {
+      "name": "内存",
+      "type": "技术"
+    }
+  },
+  {
+    "subject": {
+      "name": "reverse",
+      "type": "方法"
+    },
+    "predicate": "调用",
+    "object": {
+      "name": "reverse",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式程序",
+      "type": "概念"
+    },
+    "predicate": "更容易理解",
+    "object": {
+      "name": "主观",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式程序",
+      "type": "概念"
+    },
+    "predicate": "没有副作用",
+    "object": {
+      "name": "函数",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "函数式程序",
+      "type": "概念"
+    },
+    "predicate": "没有外部状态修改",
+    "object": {
+      "name": "函数",
+      "type": "方法"
+    }
+  },
+  {
+    "subject": {
+      "name": "单元测试",
+      "type": "实践"
+    },
+    "predicate": "关注",
+    "object": {
+      "name": "参数",
+      "type": "属性"
+    }
+  },
+  {
+    "subject": {
+      "name": "单元测试",
+      "type": "实践"
+    },
+    "predicate": "不需要担心",
+    "object": {
+      "name": "函数调用顺序",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "单元测试",
+      "type": "实践"
+    },
+    "predicate": "不需要设置",
+    "object": {
+      "name": "外部状态值",
+      "type": "概念"
+    }
+  },
+  {
+    "subject": {
+      "name": "单元测试",
+      "type": "实践"
+    },
+    "predicate": "传递",
+    "object": {
+      "name": "边界条件参数",
+      "type": "概念"
+    }
+  }
+]

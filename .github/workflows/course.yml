@@ -1,0 +1,45 @@
+name: Course checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile course Python
+        run: python -m compileall -q course
+      - name: Validate PHP and execute a local script
+        run: |
+          find course -type f -name '*.php' -print0 | xargs -0 -n1 php -l
+          php course/archives/eogee-chat/admin/auth/logout.php
+      - name: Install CPU test dependencies
+        run: python -m pip install numpy==1.26.4 pyyaml==6.0.2 'langgraph>=1,<2' 'ipython>=8,<10'
+      - name: Check notebooks and workflows and run course examples
+        run: python scripts/check_course.py
+  frontend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: course/archives/使用教程/Incident_all/FrontEnd
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit --no-fund --legacy-peer-deps
+      - run: npm run build
+      - name: Serve generated app
+        run: |
+          python -m http.server 8090 --bind 127.0.0.1 --directory dist &
+          trap 'kill $!' EXIT
+          curl --retry 4 --retry-connrefused -fsS http://127.0.0.1:8090/ | grep -q 'id="app"'

@@ -1,0 +1,113 @@
+/* 全局样式 */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* 顶部导航栏 */
+.header {
+    background-color: #16baaa;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    color: white;
+    margin: 0;
+    font-size: 24px;
+    flex: 1;
+    text-align: center;
+}
+
+.header .nav-btn {
+    background-color: white;
+    color: #16baaa;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 10px; /* 添加间距 */
+    position: absolute;
+    left: 20px; /* 调整左侧间距 */
+}
+
+.header .login-btn {
+    background-color: white;
+    color: #16baaa;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    position: absolute;
+    right: 20px; /* 调整右侧间距 */
+}
+
+.header .nav-btn:hover,
+.header .login-btn:hover {
+    background-color: #f0f0f0;
+}
+
+/* 主内容区域 */
+.main-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.main-content h2 {
+    color: #16baaa;
+    margin-bottom: 20px;
+}
+
+/* 功能按钮 */
+.function-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.function-buttons button {
+    background-color: #16baaa;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.function-buttons button:hover {
+    background-color: #129a8a;
+}
+
+/* 移动适配 */
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .header .nav-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+        left: 10px; /* 调整左侧间距 */
+    }
+
+    .header .login-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+        right: 10px; /* 调整右侧间距 */
+    }
+
+    .function-buttons button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}

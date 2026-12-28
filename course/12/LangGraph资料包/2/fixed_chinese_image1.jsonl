@@ -1,0 +1,2100 @@
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "我们很高兴地通知您，我们的Dachs布谷鸟将在TAKATA Lemnos公司的新加坡国际家具展上展出。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://ryosukefukusada.com/wp-content/uploads/2019/03/IMG_0044GesaSimons_updated_low_2.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "作品包括《每个人都是艺术家（让秘密产生效益）》（Jeder Mensch ist ein Künstler (Make the Secrets Productive)），1977年，用Braunkreuz（一种由野兔血和家庭油漆制成的材料）在木板上绘制的文字。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://cdn.artobserved.com/2010/03/Joseph-Beuys-Jeder-Mensch-ist-ein-Künstler-Make-the-Secrets-Productive-1977-wood-panel-oil-paint-Braunkreuz-flour-felt-Pace-Wildenstein.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "基础稳定的类型 - 哪种最适合您？"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.crackedslab.com/hubfs/Types%20of%20Foundation%20Stabilization.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "海洋馆码头的Helm酒吧位于达令港，毗邻悉尼水族馆和皮尔蒙特桥。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.aussietrueblue.com/helm-bar2.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Kalms正在发起一项名为“#livelifeready”的活动，旨在突出焦虑症引起的问题。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://1.bp.blogspot.com/-XTY-GpuIU_Y/WKcdUQidWMI/AAAAAAAABBY/iN7PI1laJ4Y8MWoXF-7H6h2CuGw5JTZjQCLcB/s640/step0002%2B%25281%2529.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "通过我们的长袖T恤来支持印第安纳州的寄养和收养父母！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://fosterandadoptiveparents.org/wp-content/uploads/2017/11/Long-Sleeve-T-Shirt-Black-min.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "IDX Broker今天宣布他们被评为2017年OUTSIDE最佳工作场所之一。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://ww1.prweb.com/prfiles/2017/11/07/14893393/gI_106370_idx_bptw.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Pioneer接线束颜色代码AVH BT图表及说明。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://i.imgur.com/RYduqcy.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "首届北伯灵顿火与霜节将于2月16日星期六和2月17日星期日在Dalewood高尔夫俱乐部（Cobourg市Dale路7465号）举行，正值家庭日周末。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://kawarthanow.com/wp-content/uploads/2019/02/family-day-fire-frost-festival-696x387.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "詹姆斯·德拉蒙德的《古苏格兰武器》，由爱丁堡和伦敦的乔治·沃特斯顿及其子公司于1881年出版。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://albanarms.com/wp-content/uploads/2018/06/10-28.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "清理马拉松：处理绕路，用清理宾果游戏让清理变得有趣，2018年清理挑战，清理马拉松：钱包和门厅，假日清理挑战开始！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.happyorganizedlife.com/wp-content/uploads/2015/02/Declutterathon-purses-and-entryways-150x150.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Sweetie Land`是一款基于甜点概念的在线老虎机游戏，由Pariplay软件开发，拥有25条赢线和5个转轴。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.allfreechips.com/image/slots/sw/sweetie-land4128831.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "“星星”老师礼物罐 - 准备一个可爱的罐子，装满星爆糖，制作这个快速简单的老师感恩礼物！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://4.bp.blogspot.com/-zAW79zEJeBM/WP46bUHDQoI/AAAAAAAANMs/Rla1oOriBLU-8qu_0QU3taOCSn87r--fACLcB/s1600/55003dc4b026f-easter-craft-carrot-pops-0305-s2.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "《索汉：我们时代的故事》是尼基·杰拉德所著，由Short Books出版。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://truecrimereader.com/wp-content/uploads/2011/08/soham.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Twinlab每日一粒多种维生素和矿物质无铁胶囊"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://media.swansonvitamins.com/images/items/master/TL465.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "我们正在赠送2本Nicky Epstein的《逐块编织》书籍。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://niceandknit.files.wordpress.com/2011/09/blog4.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "猎头说：OPST Commando头是您可以购买的最多功能的“Skagit”头。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.headhuntersflyshop.com/wp-content/uploads/2015/09/455105807-600x400.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Grounds & Hounds Coffee Co. | Grounds & Hounds Coffee Co.致力于利用公平贸易有机咖啡的销售来支持无杀害救援组织，为流浪狗提供安全的庇护所。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://communitypetcoalition.org/wp-content/uploads/2015/03/hounds-and-grounds-150x150.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "费城76人队吉祥物富兰克林狗T恤衫有成人和青少年尺码可选。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://d1w8c6s6gmwlek.cloudfront.net/surelytees.com/products/351/569/35156951.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "迈克的帮派是罗斯玛丽·韦尔为儿童写的一本古董狗书。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://4.bp.blogspot.com/-9wKRNtGQM1o/VeoPRXblkpI/AAAAAAAAFF8/c-4eCy5151M/s1600/IMG_0007.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "在这个翠鸟字艺术印刷品上添加您自己的文字。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://abcprints.co.uk/wp-content/uploads/2018/07/Kingfisher-word-art-light-oak-frame-300x300.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "砂拉越风味奶油面包 - 奶油馅料"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://kwgls.files.wordpress.com/2013/07/img_06141.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "更令人惊奇的是，马丁的钛芯弦使用的钛和镍的组合提供了天然的耐腐蚀性，这意味着它们在正常情况下会持续非常长的时间！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.americanmusical.com/Galleria/2/MAT 41MTCN160-Large.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "2014年3月9日 - BEREADY学院荣获美国商业卓越协会（USIEC）评选的2013年度北卡罗来纳州卓越奖，超越同行和竞争对手。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://bereadyacademy.com/wp-content/uploads/2014/03/369WAQ.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "布朗牌牙买加姜精华——弗雷德里克·布朗，化学家和药剂师，费城栗树街和第五街东北角，布朗牌牙买加姜精华的唯一制造商，被医学界认可和推荐，并成为美国家庭常备药的标准。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://baybottles.com/wp-content/uploads/2018/10/Brown-1885.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Shou-Ching和我非常高兴地宣布，备受期待的《完美健康饮食》德文版将于4月11日发布，并已经可以购买！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://perfecthealthdiet.com/wp/wp-content/uploads/2018/03/Jaminet_Perfect-Health-Diet_3D-706x1024.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "看起来史密森尼学会制作了一份传单（左侧显示），宣传其IMAX影院。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://blog.drwile.com/wp-content/uploads/2012/07/smithsonian.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "1301PE很高兴宣布与丹麦艺术家组合SUPERFLEX的第五次展览，题为“无论什么都行”。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://static1.squarespace.com/static/59cc690fcf81e0b2a21215aa/t/5a3047288165f56b0e9e8781/1520984444494/SUPERFLEX_POSTER_final.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "#56 如果访问的英雄没有足够的智慧，那么Conflux极光将不会教授他们3-5级的法术。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://heroes3wog.net/wp-content/uploads/2018/04/56_aurora.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "现在，卡尔德厨房有三种产品可供选择：传统的印度酸黄瓜酱 - 在2016年获得了著名的“大味道奖” - 辣辣黄瓜酱和傻傻黄瓜酱，适合喜欢辣的人。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.savour-magazine.co.uk/wp-content/uploads/2017/06/31052017-DSC_8979-Modifier.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "`当布莱恩和利恩·朱厄特在佛蒙特州的一个塔可餐厅用餐时，他们发现了一辆加利福尼亚州的车牌，上面的字母拼出了我的第三本书《超级宇宙冠军学说》的标题，他们感到很"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.berkshirefinearts.com/uploadedImages/articles/6671ultra-cosmic_2016-08-05_151810.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "在DJkit.com上查看Cameo WOOKIE 200 R激光灯-附带2年保修！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://i1.ytimg.com/vi/shnS5Gk709c/0.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "我们非常确信您和您的教会会喜欢来自Celebrate Communion的预包装圣餐杯和薄饼，因此我们将向您发送免费样品，以便您自己尝试。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.celebratecommunion.com/assets/images/prefilled-communion-cups-box-of-100.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "因此，下次你喝无咖啡因咖啡时，请坚持选择SWISS WATER®工艺。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://lavistadelcoffee.files.wordpress.com/2011/06/swiss-water-decaf-coffee.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "《蔬菜小子：复活节庆典狂欢派对》"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://4.bp.blogspot.com/-f99F2E2Zvxo/VRWMmdnEHzI/AAAAAAAAJq8/l3KRi_aASDg/s1600/veggie-easter-title.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "(PA) - 阅读 - 墨水吸收器广告 Goshert's 优质燃料，23 Blair Avenue - 利哈伊谷无烟煤 - 满足您需求的煤炭。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.seocom.com/postcard/ephemera/blotter/bltr18.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "一定要关注我们，有机会赢取@UTAgResearch的赠品。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://taes.tennessee.edu/upload/AgRsch/media/newsletter/giveaway.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Road Kill Grill 猪肉调味料一定是你尝过的最诱人的调味料之一！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://d14b4c7et6xw7.cloudfront.net/products/images/medium/531_2_.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Joseph D. Cooper，超小型摄影，1958年，160页。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://submin.com/general/books/books/ultra_miniature.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "我只想说我有多么爱SoPro的“Talk Derby to Me”衬衫。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://4.bp.blogspot.com/-BBxg9_EdhR4/U2JQUr3fvAI/AAAAAAAAAnA/FwRrr0-Ygyg/s1600/file_29_30.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "周日，12/31 -> 解决方案2017新年前夜派对，特别嘉宾传奇DJ Revolution，DJ Low Key，Lazy Eyez和Sur Ellz的表演！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.djlowkey.com/The_Solution_NYE_2017_Web.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "每周，新西兰先驱报和Newstalk ZB的Cooking The Books播客会探讨不同的金钱问题。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://d3wo5wojvuv7l.cloudfront.net/t_square_limited_320/images.spreaker.com/original/fb38074128c42ad3e31cd469bbfd213d.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "为了纪念国家独立周，亚利桑那州本土第一组织将在7月1日星期六至7月9日星期日期间表彰全州的本地独立企业。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://downtownphoenixjournal.com/wp-content/uploads/2014/06/IndieWeek2014-650x400-150x150.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "现在，这是一个来自过去的回忆，谁还记得上世纪70年代由肯纳SSP制造的Smash Up Derby玩具？"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.skooldays.com/blog/wp-content/uploads/smashup.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Weleda柑橘24小时滚珠止汗剂是一款易于使用的天然柠檬滚珠止汗剂。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.greenerbeauty.com/wp-content/uploads/2018/05/Weleda-Citrus-24hr-Roll-on-Deodorant-300x300.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "塔斯马尼亚最好的皮革木蜜，双包装，2个*750克罐装。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.picclickimg.com/d/l400/pict/173804300288_/Tasmanian-Honey-Company-Leatherwood-Honey-250g-350g.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "ProSource Packaging公司在2007年因销售业绩和合作伙伴关系获得Martin Yale杰出成就奖。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.machine-solution.com/Shared/images/Martin-Yale-Outstanding-Award-ProSource.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "这些铝制粉色爪印宠物身份标签来自我们的高级系列。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://cdn.ecommercedns.uk/files/8/220048/3/2428533/dog-id-pet-tag-pink-paw-print.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "IAPC营养食品成分表套装专业版CD适用于Windows，价值297美元。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://iapc.us/images/food_suite_box_cover2.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "请于2月15日星期四下午3点，加入我们在18320 NE 23rd Street为SkinPro Studio和Slipping J Storage举行的两个连续的剪彩仪式。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://choctawchamber.com/wp-content/uploads/2018/02/Copy-of-Los-Tapatios-RC.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "一款新的、极具复古风格的可组装套装即将进港，正好赶上沃尔特·迪士尼最具标志性的角色米老鼠90周年纪念日。这款乐高创意21317号“蒸汽船威利”套装以1928年米老鼠黑白短片首映命名。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.animationmagazine.net/wordpress/wp-content/uploads/LEGO-Ideas-21317-Steamboat-Willie-set-post-5.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "我们有一个习惯，无论数字是什么，我们都喜欢计算。一对老年夫妇正在寻找一个可以退休的城镇，他们发现了位于加利福尼亚州圣巴巴拉县的夏令地，那里有一个路标，上面写着：夏令地人口 海拔高度 建立年份 3001 208 1870 总计 5079 “让我们在这里定居，这里有幽默感，”妻子说道；于是他们就在那里定居了。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://present5.com/presentation/22125299fa70005a7dc8604cf0c9e65e/image-6.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Bovino脆皮草饲牛肉干标注为“无糖”、“无防腐剂”、“无麸质”，当然还有“草饲”。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://2.bp.blogspot.com/-xk1cZhLhWWM/W_MkmdDLqII/AAAAAAABk0M/bdGVjksewT4JL_SHx37BQM7dMD1R0nqegCLcBGAs/s1600/bovino-crispy-grass-fed-beef-jerky.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "这是本周电影周六挑战的第三个挑战，我们选择了蒂姆·波顿1993年的电影：《圣诞夜惊魂》！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://4.bp.blogspot.com/_l0FGHWttjxA/SQMceYC1MgI/AAAAAAAAA3U/kUNf7fVn_Lg/s400/Cinema+Saturday+3+-The+Nightmare+Before+Christmas.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Pilot Juice Paint Pastel Color Set将在马尼拉国际书展期间（9月12日至16日）独家在Pilot Pens展位上发售，地点为SMX会议中心，位于Pasay City。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://images.summitmedia-digital.com/spotph/images/2018/09/06/pilot-juice-paint-poster.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "默克公司案例分析（A）1978年，默克研究实验室主管P·罗伊·瓦格洛斯博士面临一个伦理困境，是否投资于河盲症药物的研究。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.markedbyteachers.com/media/docs/newdocs/as_and_a_level/business_studies/case_studies_and_analysis/922448/images/full/img_cropped_1.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "One4All正在要求购物者在7月22日至30日的One4all购物周期间挖出他们的One4all礼品卡。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.city-square.ie/wp-content/uploads/2017/07/Shop-4-crumlin-75640.fw_-300x300.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Gaston Luga是一家位于瑞典斯德哥尔摩市中心的背包零售商，最近进入了新加坡和马来西亚市场。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://3.bp.blogspot.com/-KwQQAEFUBf0/WXL7x_M6jDI/AAAAAAAASHA/J_TMGQewcYQnM6NfJPJx1IXFXa-RLsANACLcBGAs/s1600/20170721_174928.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "斯基德莫尔学院对萨拉托加县的经济影响，使用总薪资福利为$80,257,000和设计服务每年平均$1,518,169、建筑$18,311,354、家具和装饰$1,536,793以及信息技术$2,601,209的10年平均资本支出估计，利用萨拉托加县2011年RIMS II投入产出表计算了对萨拉托加县的总经济影响、家庭收入影响、就业影响和附加值。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://docplayer.net/docs-images/51/14499436/images/page_9.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Best Bairro Brands是由Interbrand Brazil开发的研究，它展示了圣保罗最受欢迎的社区品牌。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/183ada31853189.56638f237e5f7.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "无论你的动机是什么，Sustainable Williston、Long Trail Veterinary Center、Williston Recreation & Parks以及Lake Champlain Committee每年联合举办一次清理宠物粪便的活动。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://i2.wp.com/www.SustainableWilliston.org/wp-content/uploads/2019/04/csm_WEB_POSTER_2019_Williston-SW__LTVC__WRP__LCC_1-SidedPoster-Color-LetterSize_43a2dcb5941.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "KACCRRA缩写的含义是“堪萨斯州儿童保育资源和转介机构协会”。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://acronymsandslang.com/acronym_image/41/32381c8415609c5f46c8dbb3ec2bfc2a.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "SFI Offshore Mechatronics 2016 年度报告（PDF，9.4Mb）已经发布，可在以下链接中获取：SFI-Offshore-Mechatronis-Annual-Report-2016（适用于屏幕阅读）和Annual Report-2016（适用于打印阅读）。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://sfi.mechatronics.no/wp-content/uploads/2017/03/annual-report-2016.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Zoom Player MAX 14于2018年7月14日作为赠品发布！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://giveawayoftheday.com/wp-content/uploads/2018/07/a3153907884b74f7df264603dc4adf3d.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Daly International在Chatswood需要为员工定制带有公司Logo的企业衬衫和工作服。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.designhub.net.au/blogs/news/wp-content/uploads/sites/2/2016/07/daly_international_2.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "一些猫咪坐在标有“好运”或者如果它们特别幸运的话，“非常好运！”的盆或椅子上。在现代人眼中，它们是杂乱无章的设计——一个形状各异的物品上同时印有黑猫、鲜艳的纹章、地名和座右铭，有点过于花哨了。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.worldcollectorsnet.com/wp-content/uploads/2013/05/D-Black-Cats-Assorted-3.jpg-s-300x176.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "这是赫妍UV气垫霜。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://4.bp.blogspot.com/-pWi2vNypEj8/VPISvZhm8lI/AAAAAAAASG4/GT-XZJHhIVM/s1600/Hera%2BUV%2BMist%2BCushion_5.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "使用Diamond Wipes®无酒精卸妆湿巾，轻松一步温和卸妆。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.qosmedix.com/content/images/thumbs/0006078_diamond-wipes-gentle-cleansing-makeup-remover-wipes_360.jpeg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "我们2019年的第一部作品是《快点，Nate》，将于5月13日、14日、15日、21日、22日、24日上午10点和中午12点演出，以及5月25日的周六下午演出。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.ilt.org.au/wp-content/uploads/2019/03/Hurry-Up-Nate-212x300.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Sun Bum SPF 30 石榴味唇膏，售价 $4。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://assets.teenvogue.com/photos/5582a547941a95530d04603f/master/w_400,c_limit/beauty-skin-care-2012-11-pomegranate_sunbum.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Old Cork Waterworks Experience将于3月4日星期日上午11点至下午4点举办一个以工程为主题的家庭娱乐开放日。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.mykidstime.com/wp-content/uploads/2018/02/Engineers_Week_Open_Day_2018.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "2018年6月Mellow Mushroom优惠券，第一时间了解Mellow Mushroom等热门品牌的新优惠和交易，使用优惠码Show Promo Code。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://s-media-cache-ak0.pinimg.com/736x/71/94/41/719441765eb5adf729bb839a0ae1eafd.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Bixler's有成为美国最古老的珠宝商的荣誉™。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://cdn.shopify.com/s/files/1/0137/0695/2758/files/BXWB19A011_BXRevamp_Story_02_303x.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "有两个幽灵工作垫：一个标有“幽灵”，另一个标有“咻！”"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://1.bp.blogspot.com/-E-eYoQtU1sU/VDiSMFUmhyI/AAAAAAAAHX0/vGrnD35a-Ss/s1600/sample.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "勒图诺重型设备：从1921年到今天的现代奇迹的图片历史，作者Eric C. Orlemann。R.G.勒图诺被誉为“土方工程之父”，被认为是世界上最伟大的土方工程和物料搬运设备发明家之一。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://sep.yimg.com/ay/yhst-32882425685291/new-2554-letourneaua-heavy-equipment-a-photographic-history-from-1921-to-today-s-giant-marvels-5.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Yoga Fever和Elk Brewing，这两家位于Wealthy Street的企业，已经联合起来提供我们所称的“啤酒瑜伽”。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://static1.squarespace.com/static/560b1150e4b07ffc5e763b0b/t/56effc5a45bf2132b08e980b/1458568302496/Yoga-On-Tap.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "文学艺术奖：由好莱坞艺术委员会颁发，以表彰L·罗恩·哈伯德在文学艺术方面的贡献。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://authorservicesinc.com/wp-content/uploads/2018/03/hw-arts-council.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "“Tuckerbox Toys”在20世纪50年代在澳大利亚生产，这些模型与林肯品牌生产的模型无法区分。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://toysnz.com/sites/toysnz.com/files/tmp/bg_cached_resized_9f5584cf9ad690c1538e3061d3c3327f.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "图3展示了在有约束的体积指标和每加仑1美元的混合税抵免情况下，RIN价格的确定。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://farmdocdaily.illinois.edu/wp-content/uploads/2017/08/fdd082317_fig3.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "博客“食品储存和生存”的所有者安吉拉·帕斯凯特最近要求我评论她的新书，名为“自给自足和生存的食品储存”。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.tacticalintelligence.net/images/food-storage-and-survival-book.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "第12届山狮研讨会论文集，于2017年5月在科罗拉多州的埃斯特斯公园举办。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://cpw.state.co.us/PublishingImages/WildlifeSpecies/Lion-Proceedings-Cover.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "通过在Twitter上关注我们@johnfoutz @jakealmond @waxingcinematic，继续讨论。访问我们的网站www.WaxingCinematic.com和iTunes https://itunes.apple.com/us/podcast/waxing-cinematic/id872530268?mt=2，也可以通过电子邮件联系我们waxingcinematicpodcast@gmail.com。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://secureimg.stitcher.com/feedimagesplain328/64951.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "到了1920年，斯特拉斯莫尔不仅找到了一个口号，而是三个：“纸张表达情感”，“斯特拉斯莫尔表现纸张”，“纸质广告图形化”。虽然用了略微不同的方式，但它们都表达了同样的意思。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.paulshawletterdesign.com/wp-content/uploads/2017/11/Strathmore-Paper-March-5-1916-American-Printer-vol-62-1916-lores.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "最后一次“KHAN QUEST”演习于2013年8月3日至14日进行，来自14个国家的1000名人员参加了演习。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://mongolianembassy.us/wp-content/uploads/2013/07/khaan-quest-small.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "私人音乐课作业练习日志 螺旋装订本 - Maureen Spranza博士著"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://paradispublications.com/sitebuildercontent/sitebuilderpictures/.pond/PrivateMusicSCALED.JPG.w300h368.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Reynolds 切-莱蜡纸 75 平方英尺"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://ecx.images-amazon.com/images/I/21RvZw-IHXL._SL300_.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "外交威慑：安妮·E·索著。为了维护外交的有效性，国家有时会在可以通过虚张声势达到目标时屈服于他人的要求。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://images-na.ssl-images-amazon.com/images/I/41AL6Ki8gEL._SX331_BO1,204,203,200_.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "YOYWall获得2017年红点设计奖！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://www.innermost.net/wp-content/uploads/2018/06/YOYWall-RedDot-Award-eShot.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "iFish USA在2012年最佳应用程序大奖中被提名为最佳户外应用程序。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://appsforanglers.com/news/../images/news/usa_bestAppEverAwards.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "作为防火周的一部分，Fanwood市市长Colleen Mahr发布了一份声明，鼓励Fanwood市民审查家庭防火安全计划。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://image.jimcdn.com/app/cms/image/transf/dimension=346x10000:format=jpg/path/s7bb25859069cf54c/image/i777122d9c0f34d45/version/1509416091/image.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "在2019年3月的CIRCulator气候时事通讯中，安·穆尼描述了如何创建西北气候工具箱工作簿以及它为您提供的指导，以使用西北气候工具箱并创建气候数据故事。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://climatetoolbox.org/sites/default/files/inline-images/Screen%20Shot%202019-03-20%20at%209.35.27%20AM.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Corona Cigar公司博客：为Vicente投票| 100％的收益将捐赠给东南导盲犬！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://1.bp.blogspot.com/-Etk8rhOY2XI/WZcsSADZsnI/AAAAAAAABjQ/KeeosmmhOkkYPAD-HzXKvxI8AIfTwkg2gCLcBGAs/s1600/vote_for_vicente_300.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "白天和夜晚爬行动物灯泡组合包包括我们受欢迎的日光蓝色和夜光红色爬行动物灯泡的60瓦灯泡。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://zoomed.com/wp-content/uploads/DBC-1_Day_and_Night_Reptile_Bulb_Combo_Pack.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "适合5-8岁儿童使用的vTech MobiGo触摸学习系统迪士尼赛车2游戏卡带，教授测量、数学、字母、拼写、记忆、方向等知识。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.electricgemz.co.uk/images/vtech-mobigo-disney-cars-2-cartridge-p1882-2773_medium.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "AAMFT代表“美国婚姻和家庭治疗协会”。\n如何缩写“美国婚姻和家庭治疗协会”？"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://acronymsandslang.com/acronym_image/2639/5f8338c08d73f25d2208c6f0424e64dd.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Justrite®酸腐蚀柜旨在安全、方便和安全地存储中等和易燃腐蚀物品。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://images.globalindustrial.ca/images/275x275/PG739.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "Locks Heath经典汽车俱乐部会员将享受Heritage竞争性经典汽车保险保费高达15%的折扣。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://locksheathclassiccarclub.co.uk/wp-content/uploads/2014/03/HER13008-AWK-Square-250x250.jpg"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "| 行业分析师公司。\nACDI再次赞助爱国者团队为Jillian骑行！"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://industryanalysts.com/wp-content/uploads/2019/04/41019_ACDI_jillian.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "图5：深海鱼类骨骼肌肌动蛋白热变性（a）变性速率常数和温度的依赖关系（b）Podonema longipes的示例。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.fisheriessciences.com/articles-images/fisheriessciences-Deep-sea-11-2-1-g005.png"
+                }
+            }
+        ]
+    }
+]
+[
+    {
+        "role": "system",
+        "content": "你是智谱AI公司的图片生成助手Cogview"
+    },
+    {
+        "role": "user",
+        "content": "2014年，在Sandy Schuman的领导下，书籍《我们讲述的故事：首都区故事圈的故事》出版了。"
+    },
+    {
+        "role": "assistant",
+        "content": [
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "http://www.storycircleatproctors.org/sc/./images/Stories-We-Tell-Cover.jpg"
+                }
+            }
+        ]
+    }
+]

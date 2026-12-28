@@ -1,0 +1,997 @@
+app:
+  description: eogee.com 多轮政务问答响应体
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: advanced-chat
+  name: eogee-NQA
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/ollama:0.0.3@9ded90ac00e8510119a24be7396ba77191c9610d5e1e29f59d68fa1229822fc7
+kind: app
+version: 0.1.5
+workflow:
+  conversation_variables:
+  - description: 类型
+    id: dc41a8b0-180e-4ab8-8fe1-adebf82a2daf
+    name: type
+    selector:
+    - conversation
+    - type
+    value: ''
+    value_type: string
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      - .MP4
+      - .MOV
+      - .MPEG
+      - .MPGA
+      allowed_file_types: []
+      allowed_file_upload_methods:
+      - remote_url
+      - local_file
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: 欢迎使用智能问答
+    retriever_resource:
+      enabled: false
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions:
+    - 企业开办
+    - 医疗养老
+    - 教育教学
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: question-classifier
+      id: 1741972320254-true-1741768531313-target
+      source: '1741972320254'
+      sourceHandle: 'true'
+      target: '1741768531313'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: answer
+      id: 1741768531313-1-1741972719741-target
+      source: '1741768531313'
+      sourceHandle: '1'
+      target: '1741972719741'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: answer
+      id: 1741768531313-2-1741972761591-target
+      source: '1741768531313'
+      sourceHandle: '2'
+      target: '1741972761591'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: answer
+      id: 1741768531313-1741972453635-1741972784359-target
+      source: '1741768531313'
+      sourceHandle: '1741972453635'
+      target: '1741972784359'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: answer
+        targetType: assigner
+      id: 1741972784359-source-17419728721550-target
+      source: '1741972784359'
+      sourceHandle: source
+      target: '17419728721550'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: answer
+        targetType: assigner
+      id: 1741972761591-source-17419728611470-target
+      source: '1741972761591'
+      sourceHandle: source
+      target: '17419728611470'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: answer
+      id: 1741768531313-1741973051594-1741973065587-target
+      source: '1741768531313'
+      sourceHandle: '1741973051594'
+      target: '1741973065587'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: answer
+        targetType: assigner
+      id: 1741972719741-source-1741972826665-target
+      source: '1741972719741'
+      sourceHandle: source
+      target: '1741972826665'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: knowledge-retrieval
+      id: 1741972320254-5ac230ec-9575-4f54-8d30-1dd362a07656-1741973933637-target
+      source: '1741972320254'
+      sourceHandle: 5ac230ec-9575-4f54-8d30-1dd362a07656
+      target: '1741973933637'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1741973933637-source-1741973975446-target
+      source: '1741973933637'
+      sourceHandle: source
+      target: '1741973975446'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: knowledge-retrieval
+      id: 1741972320254-6e10eb9c-9225-4170-9084-94a357e82406-1741974117156-target
+      source: '1741972320254'
+      sourceHandle: 6e10eb9c-9225-4170-9084-94a357e82406
+      target: '1741974117156'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1741974117156-source-17419741344930-target
+      source: '1741974117156'
+      sourceHandle: source
+      target: '17419741344930'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1741973975446-source-1741974203847-target
+      source: '1741973975446'
+      sourceHandle: source
+      target: '1741974203847'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 17419741344930-source-1741974220103-target
+      source: '17419741344930'
+      sourceHandle: source
+      target: '1741974220103'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: knowledge-retrieval
+      id: 1741972320254-7a84e979-597d-403a-ba50-07165711719e-1741974981989-target
+      source: '1741972320254'
+      sourceHandle: 7a84e979-597d-403a-ba50-07165711719e
+      target: '1741974981989'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1741974981989-source-1741975009742-target
+      source: '1741974981989'
+      sourceHandle: source
+      target: '1741975009742'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1741975009742--1741975030118-target
+      source: '1741975009742'
+      sourceHandle: source
+      target: '1741975030118'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: if-else
+      id: start-source-1741977884894-target
+      source: start
+      sourceHandle: source
+      target: '1741977884894'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: question-classifier
+      id: 1741977884894-true-1741768531313-target
+      source: '1741977884894'
+      sourceHandle: 'true'
+      target: '1741768531313'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: parameter-extractor
+      id: 1741977884894-false-1741976118641-target
+      source: '1741977884894'
+      sourceHandle: 'false'
+      target: '1741976118641'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: parameter-extractor
+        targetType: if-else
+      id: 1741976118641-source-1741977929096-target
+      source: '1741976118641'
+      sourceHandle: source
+      target: '1741977929096'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: question-classifier
+      id: 1741977929096-true-1741768531313-target
+      source: '1741977929096'
+      sourceHandle: 'true'
+      target: '1741768531313'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: if-else
+        targetType: if-else
+      id: 1741977929096-false-1741972320254-target
+      source: '1741977929096'
+      sourceHandle: 'false'
+      target: '1741972320254'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        selected: false
+        title: START
+        type: start
+        variables: []
+      height: 53
+      id: start
+      position:
+        x: 30
+        y: 263
+      positionAbsolute:
+        x: 30
+        y: 263
+      selected: false
+      type: custom
+      width: 243
+    - data:
+        classes:
+        - id: '1'
+          name: 企业开办
+        - id: '2'
+          name: 教育教学
+        - id: '1741972453635'
+          name: 医疗养老
+        - id: '1741973051594'
+          name: 其他
+        desc: ''
+        instructions: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        query_variable_selector:
+        - start
+        - sys.query
+        selected: false
+        title: 问题分类器
+        topics: []
+        type: question-classifier
+        vision:
+          enabled: false
+      height: 247
+      id: '1741768531313'
+      position:
+        x: 1550
+        y: 356
+      positionAbsolute:
+        x: 1550
+        y: 356
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: contains
+            id: 49e5d9a5-5522-4578-b4ee-cc89d714ba2a
+            numberVarType: constant
+            value: 其他
+            varType: string
+            variable_selector:
+            - conversation
+            - type
+          id: 'true'
+          logical_operator: and
+        - case_id: 5ac230ec-9575-4f54-8d30-1dd362a07656
+          conditions:
+          - comparison_operator: contains
+            id: 85ecfb22-a48e-4c73-81aa-4709c7ef82bf
+            value: 企业开办
+            varType: string
+            variable_selector:
+            - conversation
+            - type
+          id: 5ac230ec-9575-4f54-8d30-1dd362a07656
+          logical_operator: and
+        - case_id: 6e10eb9c-9225-4170-9084-94a357e82406
+          conditions:
+          - comparison_operator: contains
+            id: e4bc3b6c-5efc-4044-aecb-cafbbcafefb0
+            value: 教育教学
+            varType: string
+            variable_selector:
+            - conversation
+            - type
+          id: 6e10eb9c-9225-4170-9084-94a357e82406
+          logical_operator: and
+        - case_id: 7a84e979-597d-403a-ba50-07165711719e
+          conditions:
+          - comparison_operator: contains
+            id: fbab10af-b1b7-413a-87db-68b19006dc36
+            value: 医疗养老
+            varType: string
+            variable_selector:
+            - conversation
+            - type
+          id: 7a84e979-597d-403a-ba50-07165711719e
+          logical_operator: and
+        desc: ''
+        selected: false
+        title: 条件分支
+        type: if-else
+      height: 269
+      id: '1741972320254'
+      position:
+        x: 1246
+        y: 978
+      positionAbsolute:
+        x: 1246
+        y: 978
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: '请问您是想新增设立下列那种类型的企业：
+
+          个人独资企业、合伙企业、外资企业'
+        desc: ''
+        selected: false
+        title: 直接回复
+        type: answer
+        variables: []
+      height: 133
+      id: '1741972719741'
+      position:
+        x: 1854
+        y: 356
+      positionAbsolute:
+        x: 1854
+        y: 356
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: 请问您是学生、学生家长还是教师职工？
+        desc: ''
+        selected: false
+        title: 直接回复 2
+        type: answer
+        variables: []
+      height: 117
+      id: '1741972761591'
+      position:
+        x: 1854
+        y: 530
+      positionAbsolute:
+        x: 1854
+        y: 530
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: 请问您是想咨询退休养老政策还是其他？
+        desc: ''
+        selected: false
+        title: 直接回复 3
+        type: answer
+        variables: []
+      height: 117
+      id: '1741972784359'
+      position:
+        x: 1854
+        y: 688
+      positionAbsolute:
+        x: 1854
+        y: 688
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        items:
+        - input_type: constant
+          operation: set
+          value: 企业开办
+          variable_selector:
+          - conversation
+          - type
+          write_mode: over-write
+        selected: false
+        title: 变量赋值1
+        type: assigner
+        version: '2'
+      height: 87
+      id: '1741972826665'
+      position:
+        x: 2158
+        y: 356
+      positionAbsolute:
+        x: 2158
+        y: 356
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        items:
+        - input_type: constant
+          operation: set
+          value: 教育教学
+          variable_selector:
+          - conversation
+          - type
+          write_mode: over-write
+        selected: false
+        title: 变量赋值2
+        type: assigner
+        version: '2'
+      height: 87
+      id: '17419728611470'
+      position:
+        x: 2158
+        y: 522
+      positionAbsolute:
+        x: 2158
+        y: 522
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        items:
+        - input_type: constant
+          operation: set
+          value: 医疗养老
+          variable_selector:
+          - conversation
+          - type
+          write_mode: over-write
+        selected: false
+        title: 变量赋值3
+        type: assigner
+        version: '2'
+      height: 87
+      id: '17419728721550'
+      position:
+        x: 2158
+        y: 680
+      positionAbsolute:
+        x: 2158
+        y: 680
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: 您好，我现在仅能在企业开办、教育教学和医疗养老领域为您提供服务，如有其他问题请前往我单位现场咨询
+        desc: ''
+        selected: false
+        title: 直接回复 4
+        type: answer
+        variables: []
+      height: 133
+      id: '1741973065587'
+      position:
+        x: 1854
+        y: 846
+      positionAbsolute:
+        x: 1854
+        y: 846
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        dataset_ids:
+        - 21896603-bd54-4449-8f9f-4142ccaa7cb7
+        desc: ''
+        multiple_retrieval_config:
+          reranking_enable: true
+          reranking_mode: weighted_score
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0.3
+            vector_setting:
+              embedding_model_name: bge-m3:latest
+              embedding_provider_name: langgenius/ollama/ollama
+              vector_weight: 0.7
+        query_variable_selector:
+        - start
+        - sys.query
+        retrieval_mode: multiple
+        selected: false
+        title: 知识检索
+        type: knowledge-retrieval
+      height: 91
+      id: '1741973933637'
+      position:
+        x: 1550
+        y: 1076
+      positionAbsolute:
+        x: 1550
+        y: 1076
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1741973933637'
+          - result
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: 10c0da73-1f89-4182-9bba-08a8b2afb80f
+          role: system
+          text: '{{#context#}}{{#sys.query#}}'
+        selected: false
+        title: LLM
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1741973975446'
+      position:
+        x: 1854
+        y: 1020
+      positionAbsolute:
+        x: 1854
+        y: 1020
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        dataset_ids:
+        - a44ac3b0-1393-4ef1-ae07-2d92647e8d02
+        desc: ''
+        multiple_retrieval_config:
+          reranking_enable: true
+          reranking_mode: weighted_score
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0.3
+            vector_setting:
+              embedding_model_name: bge-m3:latest
+              embedding_provider_name: langgenius/ollama/ollama
+              vector_weight: 0.7
+        query_variable_selector:
+        - start
+        - sys.query
+        retrieval_mode: multiple
+        selected: false
+        title: 知识检索 2
+        type: knowledge-retrieval
+      height: 91
+      id: '1741974117156'
+      position:
+        x: 1550
+        y: 1221
+      positionAbsolute:
+        x: 1550
+        y: 1221
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1741974117156'
+          - result
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: 10c0da73-1f89-4182-9bba-08a8b2afb80f
+          role: system
+          text: '{{#context#}}{{#sys.query#}}'
+        selected: false
+        title: LLM (1)
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '17419741344930'
+      position:
+        x: 1854
+        y: 1165
+      positionAbsolute:
+        x: 1854
+        y: 1165
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: '{{#1741973975446.text#}}'
+        desc: ''
+        selected: false
+        title: 直接回复 5
+        type: answer
+        variables: []
+      height: 104
+      id: '1741974203847'
+      position:
+        x: 2158
+        y: 989.5
+      positionAbsolute:
+        x: 2158
+        y: 989.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: '{{#17419741344930.text#}}'
+        desc: ''
+        selected: false
+        title: 直接回复 6
+        type: answer
+        variables: []
+      height: 104
+      id: '1741974220103'
+      position:
+        x: 2158
+        y: 1134.5
+      positionAbsolute:
+        x: 2158
+        y: 1134.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        dataset_ids:
+        - f7322e95-a7e2-4141-85e0-0c90905db63b
+        desc: ''
+        multiple_retrieval_config:
+          reranking_enable: true
+          reranking_mode: weighted_score
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0.3
+            vector_setting:
+              embedding_model_name: bge-m3:latest
+              embedding_provider_name: langgenius/ollama/ollama
+              vector_weight: 0.7
+        query_variable_selector:
+        - sys
+        - query
+        retrieval_mode: multiple
+        selected: false
+        title: 知识检索 3
+        type: knowledge-retrieval
+      height: 91
+      id: '1741974981989'
+      position:
+        x: 1550
+        y: 1366
+      positionAbsolute:
+        x: 1550
+        y: 1366
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1741974981989'
+          - result
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: 2da3d096-34c0-4402-8d39-7e6227b1ea35
+          role: system
+          text: '{{#context#}}{{#sys.query#}}'
+        selected: false
+        title: LLM 3
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1741975009742'
+      position:
+        x: 1854
+        y: 1310
+      positionAbsolute:
+        x: 1854
+        y: 1310
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        answer: '{{#1741975009742.text#}}'
+        desc: ''
+        selected: false
+        title: 直接回复 7
+        type: answer
+        variables: []
+      height: 104
+      id: '1741975030118'
+      position:
+        x: 2158
+        y: 1279.5
+      positionAbsolute:
+        x: 2158
+        y: 1279.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        instruction: 你需要根据用户的提问内容确认他的提问意图，你有以下参数内容可选，分别是"企业开办"、"教育教学"、"医疗养老"，如果无法匹配，请选择"其他"
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        parameters:
+        - description: 问题类型
+          name: type_second
+          required: true
+          type: string
+        query:
+        - sys
+        - query
+        reasoning_mode: prompt
+        selected: false
+        title: 参数提取器
+        type: parameter-extractor
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1741976118641'
+      position:
+        x: 638
+        y: 356
+      positionAbsolute:
+        x: 638
+        y: 356
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: empty
+            id: 5f8578d3-4ec6-45fc-8edf-1d6cd6859644
+            value: ''
+            varType: string
+            variable_selector:
+            - conversation
+            - type
+          id: 'true'
+          logical_operator: and
+        desc: ''
+        selected: false
+        title: 条件分支 3
+        type: if-else
+      height: 125
+      id: '1741977884894'
+      position:
+        x: 334
+        y: 263
+      positionAbsolute:
+        x: 334
+        y: 263
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: not contains
+            id: 3d663311-faef-4e2b-8ed3-18d5e6fa1aae
+            value: '{{#conversation.type#}}'
+            varType: string
+            variable_selector:
+            - '1741976118641'
+            - type_second
+          id: 'true'
+          logical_operator: and
+        desc: ''
+        selected: false
+        title: 条件分支 3
+        type: if-else
+      height: 125
+      id: '1741977929096'
+      position:
+        x: 942
+        y: 356
+      positionAbsolute:
+        x: 942
+        y: 356
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    viewport:
+      x: -1031.5677495994037
+      y: -234.7557652270973
+      zoom: 0.9201876506248755

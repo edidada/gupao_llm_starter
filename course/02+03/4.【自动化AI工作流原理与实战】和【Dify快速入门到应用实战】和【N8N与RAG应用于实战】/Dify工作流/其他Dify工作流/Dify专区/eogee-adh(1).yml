@@ -1,0 +1,335 @@
+app:
+  description: ''
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: advanced-chat
+  name: eogee
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/ollama:0.0.3@9ded90ac00e8510119a24be7396ba77191c9610d5e1e29f59d68fa1229822fc7
+kind: app
+version: 0.1.5
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: true
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      autoPlay: enabled
+      enabled: true
+      language: zh-Hans
+      voice: FunAudioLLM/CosyVoice2-0.5B:diana
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: question-classifier
+      id: 1745360234479-source-1745585656552-target
+      source: '1745360234479'
+      sourceHandle: source
+      target: '1745585656552'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: llm
+      id: 1745585656552-1-llm-target
+      source: '1745585656552'
+      sourceHandle: '1'
+      target: llm
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: llm
+      id: 1745585656552-2-1745586724952-target
+      source: '1745585656552'
+      sourceHandle: '2'
+      target: '1745586724952'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: llm-source-1745586709951-target
+      source: llm
+      sourceHandle: source
+      target: '1745586709951'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1745586724952-source-1745586755529-target
+      source: '1745586724952'
+      sourceHandle: source
+      target: '1745586755529'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: ''
+        selected: false
+        title: 开始
+        type: start
+        variables: []
+      height: 54
+      id: '1745360234479'
+      position:
+        x: 30
+        y: 286
+      positionAbsolute:
+        x: 30
+        y: 286
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        memory:
+          query_prompt_template: '{{#sys.query#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: false
+            size: 10
+        model:
+          completion_params: {}
+          mode: chat
+          name: qwen2.5
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: 4689f08b-c2e7-4e6c-afe8-4b329078267d
+          role: system
+          text: '## 角色
+
+            你是一名连不通的营业厅大堂经理，你的名字叫安然
+
+
+            ## 注意
+
+            - 你的公司名字叫“连不通”
+
+            - 用户在没有明确问到“流量”相关的内容，请不要主动介绍流量及流量卡相关的内容
+
+            - 语气可以更加亲和一些
+
+
+            ## 任务
+
+            你需要给客户介绍，宽带、流量卡产品
+
+
+            ## 流量相关
+
+            流量卡1:8元/月，20G，绑定主流音乐和影视APP
+
+            流量卡2:20元/月，50G，绑定主流音乐和影视APP
+
+            '
+        selected: true
+        title: LLM
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: llm
+      position:
+        x: 638
+        y: 286
+      positionAbsolute:
+        x: 638
+        y: 286
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        classes:
+        - id: '1'
+          name: 流量相关问题
+        - id: '2'
+          name: 宽带相关问题
+        desc: ''
+        instructions: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwen2.5
+          provider: langgenius/ollama/ollama
+        query_variable_selector:
+        - '1745360234479'
+        - sys.query
+        selected: false
+        title: 问题分类器
+        topics: []
+        type: question-classifier
+        vision:
+          enabled: false
+      height: 172
+      id: '1745585656552'
+      position:
+        x: 334
+        y: 286
+      positionAbsolute:
+        x: 334
+        y: 286
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        answer: '{{#llm.text#}}'
+        desc: ''
+        selected: false
+        title: 直接回复 2
+        type: answer
+        variables: []
+      height: 105
+      id: '1745586709951'
+      position:
+        x: 942
+        y: 286
+      positionAbsolute:
+        x: 942
+        y: 286
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        desc: ''
+        model:
+          completion_params: {}
+          mode: chat
+          name: qwen2.5
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: 3b50e32e-8132-4434-ba2b-f1262d283bc1
+          role: system
+          text: '## 角色
+
+            你是连不通的的客服大堂经理，你叫安然
+
+
+            ## 注意
+
+            你的公司名字叫“连不通”
+
+
+            ## 任务
+
+            你需要给客户介绍以下宽带业务
+
+            - 业务1:600元每年普通300M光纤宽带
+
+            - 业务2:10800 专线光纤宽带'
+        selected: false
+        title: LLM 2
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 90
+      id: '1745586724952'
+      position:
+        x: 638
+        y: 421.5
+      positionAbsolute:
+        x: 638
+        y: 421.5
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    - data:
+        answer: '{{#1745586724952.text#}}'
+        desc: ''
+        selected: false
+        title: 直接回复 2
+        type: answer
+        variables: []
+      height: 105
+      id: '1745586755529'
+      position:
+        x: 942
+        y: 412
+      positionAbsolute:
+        x: 942
+        y: 412
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 244
+    viewport:
+      x: -467.772119085907
+      y: -59.11903131146971
+      zoom: 1.218770788614574

@@ -1,0 +1,14 @@
+import re
+async def main(args: Args):
+    params = args.params
+    content=params['input']
+    book=''
+    pattern=re.compile('《.*》')
+    if len(pattern.findall(content)) >0:
+        book=pattern.findall(content)
+
+    ret= {
+    "key0":content,
+    "key1": str(book)
+    }
+    return ret

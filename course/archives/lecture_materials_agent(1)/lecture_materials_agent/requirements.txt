@@ -1,0 +1,9 @@
+openai
+pydantic
+starlette
+aiohttp
+asyncio
+requests
+python-dateutil
+asyncpg
+gradio

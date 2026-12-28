@@ -1,0 +1,218 @@
+app:
+  description: eogee.com 段落语句转QA问答表格内容，用于知识库的基础数据
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  mode: workflow
+  name: eogee-text2QA
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/ollama:0.0.3@9ded90ac00e8510119a24be7396ba77191c9610d5e1e29f59d68fa1229822fc7
+kind: app
+version: 0.1.5
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        image_file_size_limit: 10
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: llm
+      id: 1742396992949-source-1742397002085-target
+      source: '1742396992949'
+      sourceHandle: source
+      target: '1742397002085'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: end
+      id: 1742397002085-source-1742397196788-target
+      source: '1742397002085'
+      sourceHandle: source
+      target: '1742397196788'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        desc: ''
+        selected: false
+        title: 开始
+        type: start
+        variables:
+        - label: content
+          max_length: 99999
+          options: []
+          required: true
+          type: paragraph
+          variable: content
+      height: 89
+      id: '1742396992949'
+      position:
+        x: 80
+        y: 282
+      positionAbsolute:
+        x: 80
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1742396992949'
+          - content
+        desc: ''
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwq:latest
+          provider: langgenius/ollama/ollama
+        prompt_template:
+        - id: e22b6b80-2a3b-4d89-9fe1-014013fc10f3
+          role: system
+          text: '{{#context#}}
+
+            ### 角色
+
+            你是一名文档分析师，你需要根据我给你的内容，生成问题和答案。
+
+
+            ### 任务
+
+            根据我给你的内容，生成问题和答案。
+
+
+            ### 示例
+
+            你需要识别以下内容：
+
+            "# 逆变器电压的合理区间
+
+
+            逆变器电压的合理区间一般为100-230V，超出这个范围可能会导致逆变器损坏、失效、甚至烧坏。超过235V就会对附近的村民用电造成影响，严重的会影响影响线路安全稳定运行。"
+
+
+            生成为：
+
+
+            | question问题 | answer回答内容 |
+
+            | --- | --- |
+
+            | 逆变器电压为什么不让调高一点？ | 如果您想通过提高逆变器电压的方式提高发电效率，我们不建议这么做。因为长期的过电压对逆变器使用寿命有影响，而且电压超过235V就会对附近的村民用电造成影响，严重的会影响影响线路安全稳定运行，因此不要随便调高逆变器出口电压。
+            |
+
+
+            ### 要求
+
+            - 请注意语法和语气，尽量保持客观、真实。
+
+            - 请注意问题的简单化，避免过度陈述。
+
+            - 请注意答案的简洁明了，避免过多的解释。
+
+            - 请注意问题和答案的重复性，避免出现重复的问题和答案。
+
+            - 请注意question问题和answer答案的条数不要超过3个。'
+        selected: false
+        title: LLM
+        type: llm
+        variables: []
+        vision:
+          enabled: false
+      height: 89
+      id: '1742397002085'
+      position:
+        x: 384
+        y: 282
+      positionAbsolute:
+        x: 384
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    - data:
+        desc: ''
+        outputs:
+        - value_selector:
+          - '1742397002085'
+          - text
+          variable: out
+        selected: false
+        title: 结束
+        type: end
+      height: 89
+      id: '1742397196788'
+      position:
+        x: 688
+        y: 282
+      positionAbsolute:
+        x: 688
+        y: 282
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 243
+    viewport:
+      x: 148
+      y: 47
+      zoom: 1
