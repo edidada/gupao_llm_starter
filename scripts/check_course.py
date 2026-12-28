@@ -38,7 +38,7 @@ for path in root.rglob("*.y*ml"):
     yaml.safe_load(raw)
     valid += 1
 print("YAML parsed:", valid, "HTML:", html)
-assert len(notebooks) >= 99 and valid >= 277 and html <= 18
+assert len(notebooks) >= 122 and valid >= 277 and html <= 18
 
 trie = runpy.run_path(str(one("easykmap_tree1.py")))
 tree = trie["build"]([("apple", 100), ("app", 50), ("application", 80)])
@@ -62,3 +62,38 @@ for value, expected in [(0.1, "高兴!"), (0.9, "悲伤!")]:
         result = eval(steps[5].strip(), scope)
     assert result["graph_state"] == "你好我很" + expected, result
 print("LangGraph both branches OK")
+
+scope = {}
+for code in cells("10-Python循环.ipynb"):
+    exec(code, scope)
+assert scope["i"] == 11
+print("Python loop notebook OK")
+
+scope = {}
+steps = cells("并行.ipynb")
+for i in (2, 6, 8):
+    exec(steps[i].partition("display(Image(")[0], scope)
+    values = eval(steps[i + 1].strip(), scope)["state"]
+    if i == 2:
+        assert values == ["我是 D"], values
+    else:
+        assert values[0] == "我是 A" and values[-1] == "我是 D", values
+        assert sorted(values[1:-1]) == (["我是 B", "我是 C"] if i == 6 else
+                                        ["我是 B", "我是 B2", "我是 C"]), values
+print("LangGraph serial, parallel and join OK")
+
+# The original module performs unrelated top-level I/O on an absolute path.
+# Execute its actual function body against the downloaded workbook.
+import ast
+import pandas as pd
+
+path = one("series_predict.py")
+fn, = [n for n in ast.parse(path.read_bytes()).body
+       if isinstance(n, ast.FunctionDef) and n.name == "simple_moving_average"]
+scope = {}
+exec(compile(ast.Module(body=[fn], type_ignores=[]), str(path), "exec"), scope)
+prices = pd.read_excel(one("stock_data.xlsx"), sheet_name="中国银行")["Close"].dropna()
+averages = scope["simple_moving_average"](prices, 3)
+assert len(prices) >= 3 and averages.iloc[:2].isna().all()
+np.testing.assert_allclose(averages.iloc[2:], np.convolve(prices, np.ones(3)/3, "valid"))
+print("Stock workbook rolling mean OK:", len(prices))

@@ -2,6 +2,8 @@
 
 课程为《AI 大模型零基础到商业实战全栈课》。本仓库保存 2026-12-28 本地下载目录的文字整理，便于离线查阅和按原文件复核。
 
+[网盘源码](course/) · [运行范围与 GPU 需求](docs/course-code.md) · [GitHub Actions](https://github.com/edidada/gupao_llm_starter/actions/workflows/course.yml)
+
 | 要查什么 | 入口 |
 |---|---|
 | 本地部署、Python、数据分析、LangChain、RAG、Dify 和答疑 | [实战回看指南](docs/practice.md) |
