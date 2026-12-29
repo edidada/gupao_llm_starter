@@ -1,14 +1,6 @@
-"""在 GitHub Actions 的 CPU 环境里逐个运行课程 Notebook，把运行结果打印到日志并生成 Markdown 结果。
-
-用法:
-    python scripts/run_course_notebooks.py --out run-results
-
-只跑离线 CPU 可执行的基础章节 Notebook（Python 基础、NumPy、Matplotlib、Pandas、Seaborn）。
-交互输入、Shell 魔法命令和缺失的数据文件会被跳过或记录为失败，不影响后续单元。
-"""
+"""在 CPU 环境里逐个运行课程基础章节 Notebook，把结果打印到日志并生成 Markdown（原 scripts/run_course_notebooks.py）。"""
 from __future__ import annotations
 
-import argparse
 import ast
 import builtins
 import io
@@ -26,6 +18,8 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+
+from .paths import find_repo_root  # noqa: E402
 
 warnings.filterwarnings("ignore")
 
@@ -242,7 +236,7 @@ def print_notebook_log(group: str, name: str, records: list[dict]) -> None:
     print(f"\n=== [{group}] {name} | ok={c['ok']} skip={c['skip']} fail={c['fail']} timeout={c['timeout']} ===")
     for r in records:
         tag = f"[C{r['idx']:02d} {r['status']}]"
-        if r["status"] in ("ok", "writefile") and r["output"].strip():
+        if r["status"] == "ok" and r["output"].strip():
             print(tag + " " + trunc(r["output"], LOG_LIMIT).replace("\n", "\n    "))
         elif r["status"] == "ok":
             print(tag + " (无输出)")
@@ -255,28 +249,20 @@ def print_notebook_log(group: str, name: str, records: list[dict]) -> None:
             print(tag + " " + trunc(tail, 400).replace("\n", "\n    "))
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default="run-results")
-    ap.add_argument("--group", action="append", help="只跑指定分组，可重复")
-    args = ap.parse_args()
-
-    root = Path(__file__).resolve().parents[1]
-    out_dir = Path(args.out)
-    out_dir.mkdir(parents=True, exist_ok=True)
-
+def run_all(root: Path | None = None, out_dir: str = "run-results", groups: list[str] | None = None) -> int:
+    root = Path(root) if root else find_repo_root()
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
     summary_rows = []
     total = {"ok": 0, "skip": 0, "fail": 0, "timeout": 0, "notebooks": 0}
     for group, rel_dir in GROUPS:
-        if args.group and group not in args.group:
+        if groups and group not in groups:
             continue
         base = root / rel_dir
         if not base.exists():
             print(f"[WARN] 目录不存在: {rel_dir}")
             continue
-        notebooks = sorted(
-            p for p in base.rglob("*.ipynb") if ".ipynb_checkpoints" not in p.parts
-        )
+        notebooks = sorted(p for p in base.rglob("*.ipynb") if ".ipynb_checkpoints" not in p.parts)
         print(f"\n########## 分组 {group}: {len(notebooks)} 个 Notebook ##########")
         for nb in notebooks:
             rel = nb.relative_to(root).as_posix()
@@ -288,28 +274,24 @@ def main() -> int:
             total["fail"] += c["fail"]
             total["timeout"] += c["timeout"]
             total["notebooks"] += 1
-            summary_rows.append((group, nb.name, c["ok"], c["skip"], c["fail"], c["timeout"], nb.relative_to(root).as_posix()))
+            summary_rows.append((group, nb.name, c["ok"], c["skip"], c["fail"], c["timeout"]))
 
-            target = out_dir / group / nb.relative_to(base).with_suffix(".md")
+            target = out / group / nb.relative_to(base).with_suffix(".md")
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_text(notebook_markdown(rel, records), encoding="utf-8")
 
     lines = ["# 课程 Notebook 运行结果", "", f"Notebook 数: {total['notebooks']}", ""]
     lines += [f"- 成功单元: {total['ok']}", f"- 跳过单元: {total['skip']}", f"- 失败单元: {total['fail']}", f"- 超时单元: {total['timeout']}", ""]
     lines += ["| 分组 | Notebook | ok | skip | fail | timeout |", "|---|---|---:|---:|---:|---:|"]
-    for group, name, ok, skip, fail, timeout, _ in summary_rows:
+    for group, name, ok, skip, fail, timeout in summary_rows:
         lines.append(f"| {group} | {name} | {ok} | {skip} | {fail} | {timeout} |")
-    (out_dir / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (out / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
     print("\n################ 汇总 ################")
-    for group, name, ok, skip, fail, timeout, _ in summary_rows:
+    for group, name, ok, skip, fail, timeout in summary_rows:
         print(f"{group:14s} {name:42s} ok={ok} skip={skip} fail={fail} timeout={timeout}")
     print(
         f"TOTAL notebooks={total['notebooks']} ok={total['ok']} skip={total['skip']} "
         f"fail={total['fail']} timeout={total['timeout']}"
     )
     return 0
-
-
-if __name__ == "__main__":
-    raise SystemExit(main())

@@ -39,7 +39,8 @@ Ollama 的 [Modulefile](../course/06/【大模型高效部署与应用】资料/
 [工作流](../.github/workflows/course.yml)使用 Ubuntu CPU runner，支持推送、拉取请求和手动触发。通过 `gh run list --workflow course.yml` 找到运行编号，用 `gh run view <编号> --log` 查看日志。
 
 - 编译全部 Python，检查全部 PHP 语法并运行登出脚本。读取所有 Notebook 的 JSON 和单元结构，解析 YAML。18 个扩展名为 yml 的下载件实际是 HTML，单独报告，无法作为工作流导入。
-- [CPU 测试](../scripts/check_course.py)运行前缀树排序和未命中查询、Python 循环、NumPy 排序、LangGraph 条件分支和并行汇合。跳过安装命令和在线绘图。股票示例仅抽取原移动平均函数，用原工作簿与 NumPy 卷积对照，避免模块顶层的绝对路径与其他副作用。
-- [RagHop CPU 测试](../scripts/check_rag_cpu.py)导入原始 text2vec.py，阻止网络连接，使用 PyTorch CPU 验证填充掩码、全空输入、余弦相似度和单向量边界。未测试模型加载与嵌入接口。
+- [CPU 测试](../python/src/gupao_llm_starter/checks.py)运行前缀树排序和未命中查询、Python 循环、NumPy 排序、LangGraph 条件分支和并行汇合。跳过安装命令和在线绘图。股票示例仅抽取原移动平均函数，用原工作簿与 NumPy 卷积对照，避免模块顶层的绝对路径与其他副作用。
+- [RagHop CPU 测试](../python/src/gupao_llm_starter/rag_cpu.py)导入原始 text2vec.py，阻止网络连接，使用 PyTorch CPU 验证填充掩码、全空输入、余弦相似度和单向量边界。未测试模型加载与嵌入接口。
+- [ci-python](../.github/workflows/ci-python.yml)按 `llm_infra_my` 的 Python 工作流方式，用 Poetry 安装 [python/](../python/) 工程依赖并运行 pytest、课程校验与 Notebook 运行；脚本 `scripts/check_course.py`、`scripts/check_rag_cpu.py` 保留为兼容入口。
 - 对 Incident_all 的 Vue 前端安装锁定依赖、构建并通过本地 HTTP 请求检查首页。未连接 Neo4j 后端或进行浏览器交互测试。
 - CI 不启动付费 API、外部数据库、Dify 平台、交互式服务或 GPU 训练。编译与结构检查通过不能证明这些项目端到端可用。
