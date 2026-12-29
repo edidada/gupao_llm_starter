@@ -91,17 +91,25 @@ def run_checks(root: Path | None = None) -> dict:
     assert scope["i"] == 11
     print("Python loop notebook OK")
 
-    scope = {}
     steps = _cells(root, "并行.ipynb")
-    for i in (2, 6, 8):
-        exec(steps[i].partition("display(Image(")[0], scope)
-        values = eval(steps[i + 1].strip(), scope)["state"]
-        if i == 2:
-            assert values == ["我是 D"], values
-        else:
-            assert values[0] == "我是 A" and values[-1] == "我是 D", values
-            assert sorted(values[1:-1]) == (["我是 B", "我是 C"] if i == 6 else
-                                            ["我是 B", "我是 B2", "我是 C"]), values
+    import sys
+    import types
+
+    module = types.ModuleType("_gupao_course_parallel_check")
+    sys.modules[module.__name__] = module
+    scope = module.__dict__
+    try:
+        for i in (2, 6, 8):
+            exec(steps[i].partition("display(Image(")[0], scope)
+            values = eval(steps[i + 1].strip(), scope)["state"]
+            if i == 2:
+                assert values == ["我是 D"], values
+            else:
+                assert values[0] == "我是 A" and values[-1] == "我是 D", values
+                assert sorted(values[1:-1]) == (["我是 B", "我是 C"] if i == 6 else
+                                                ["我是 B", "我是 B2", "我是 C"]), values
+    finally:
+        sys.modules.pop(module.__name__, None)
     print("LangGraph serial, parallel and join OK")
 
     # The original module performs unrelated top-level I/O on an absolute path.
