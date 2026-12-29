@@ -84,7 +84,7 @@ def prepare_cell(src: str, cwd: Path) -> dict:
 
     if lines and lines[0].lstrip().startswith("%%"):
         magic = lines[0].strip()
-        body = "\n".join(lines[1:])
+        _, _, body = src.partition("\n")
         if magic.startswith("%%writefile"):
             name = magic[len("%%writefile"):].strip().strip('"').strip("'")
             target = cwd / name
@@ -92,10 +92,10 @@ def prepare_cell(src: str, cwd: Path) -> dict:
             size = len(body.encode("utf-8"))
             return {"action": "writefile", "code": "", "output": f"[writefile] {name}（{size} 字节）", "note": ""}
         if magic.startswith("%%capture"):
-            lines = lines[1:]
+            lines = body.splitlines()
         else:
             notes.append(f"未知单元魔法已忽略: {magic}")
-            lines = lines[1:]
+            lines = body.splitlines()
 
     out_lines: list[str] = []
     for line in lines:
