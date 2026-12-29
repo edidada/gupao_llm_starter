@@ -1,0 +1,37 @@
+name: Course notebook results
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run-notebooks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "numpy==1.26.4" "pandas==2.2.3" "matplotlib>=3.8,<4" "seaborn>=0.13,<1" \
+            "scipy>=1.11" "openpyxl>=3.1" "xlrd>=2" "lxml>=5" "beautifulsoup4>=4" "sqlalchemy>=2" "pyyaml>=6"
+      - name: Run course notebooks
+        run: python scripts/run_course_notebooks.py --out run-results
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: course-notebook-results
+          path: run-results
+          if-no-files-found: warn
